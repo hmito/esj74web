@@ -187,6 +187,17 @@ Participation fees are as follows. For more information on how to apply for part
 |**Students**|8500 JPY|9500 JPY|
 |**Invited speakers<br/>Undergraduate or below without presentation**|Free|Free|
 
+## Disaster Evacuation Sites
+
+**Emergency Evacuation Sites for Earthquakes and Major Fires**：　Toyama Castle Ruins Park  
+**Emergency Evacuation Sites for Floods**：　The 3rd floor and above at each venue
+
+For information on evacuation sites and other resources in the event of a disaster, please also refer to the following information.
+
+<a href="https://d2800000147bueaq.my.salesforce-sites.com/bousai2/" target="_blank">Toyama Disaster Prevention Web</a>  
+<a href="https://tca-toyama.jp/file_upload/100124/_main/100124_02.pdf" target="_blank">Toyama City Disaster Prevention (Evacuation Sites) Map</a>  
+(All links lead to external sites)
+
 ## Mixer
 
 There will be no official mixer or social networking event at this conference. We encourage you to explore the city of Toyama and enjoy interacting with other participants.
