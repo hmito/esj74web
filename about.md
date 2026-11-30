@@ -83,12 +83,18 @@ remarks:
 <tr class="even">
 <td colspan=2>総会</td>
 <td></td>
-<td colspan=4 style="text-align:center">未定</td>
+<td></td>
+<td></td>
+<td>○</td>
+<td></td>
 </tr>
 <tr class="odd">
 <td colspan=2>授賞式・受賞講演</td>
 <td></td>
-<td colspan=4 style="text-align:center">未定</td>
+<td></td>
+<td></td>
+<td>○</td>
+<td></td>
 </tr>
 <!--
 <tr class="even">
@@ -101,11 +107,27 @@ remarks:
 <td></td>
 </tr>-->
 <tr class="even">
-<td colspan=2><a href="/sessions#ER-シンポジウム">ERシンポジウム</a>、<a href="/sessions#公募セッション">公募セッション</a>、シンポジウム</td>
+<td colspan=2><a href="/sessions#ER-シンポジウム">ERシンポジウム</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>○</td>
+</tr>
+<tr class="odd">
+<td colspan=2><a href="/sessions#公募セッション">公募セッション</a></td>
+<td></td>
 <td></td>
 <td>○</td>
 <td>○</td>
+<td></td>
+</tr>
+<tr class="even">
+<td colspan=2>シンポジウム</td>
+<td></td>
 <td>○</td>
+<td>○</td>
+<td></td>
 <td>○</td>
 </tr>
 <tr class="odd">
@@ -119,7 +141,7 @@ remarks:
 <tr class="even">
 <td colspan=2>フォーラム</td>
 <td></td>
-<td>○</td>
+<td></td>
 <td>○</td>
 <td>○</td>
 <td>○</td>

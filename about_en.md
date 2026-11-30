@@ -84,11 +84,19 @@ For information on registration and presentation submissions, please see [**Regi
 <tbody>
 <tr class="even">
 <td colspan=2>General Meeting</td>
-<td colspan=6 style="text-align:center">TBD</td>
+<td></td>
+<td></td>
+<td></td>
+<td>○</td>
+<td></td>
 </tr>
 <tr class="odd">
 <td colspan=2>Award Ceremony & Lectures</td>
-<td colspan=6 style="text-align:center">TBD</td>
+<td></td>
+<td></td>
+<td></td>
+<td>○</td>
+<td></td>
 </tr>
 <!--
 <tr class="even">
@@ -101,11 +109,27 @@ For information on registration and presentation submissions, please see [**Regi
 <td></td>
 </tr>-->
 <tr class="even">
-<td colspan=2><a href="/sessions_en#ER-Symposia">ER Symposia</a>, <a href="/sessions_en#Open-Session">Open Sessions</a>, <a href="/regist_session_en">Symposia</a></td>
+<td colspan=2><a href="/sessions_en#ER-Symposia">ER Symposia</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>○</td>
+</tr>
+<tr class="odd">
+<td colspan=2><a href="/sessions_en#Open-Session">Open Sessions</a></td>
+<td></td>
 <td></td>
 <td>○</td>
 <td>○</td>
+<td></td>
+</tr>
+<tr class="even">
+<td colspan=2><a href="/regist_session_en">Symposia</a></td>
+<td></td>
 <td>○</td>
+<td>○</td>
+<td></td>
 <td>○</td>
 </tr>
 <tr class="odd">
@@ -119,7 +143,7 @@ For information on registration and presentation submissions, please see [**Regi
 <tr class="even">
 <td colspan=2>Forums</td>
 <td></td>
-<td>○</td>
+<td></td>
 <td>○</td>
 <td>○</td>
 <td>○</td>
