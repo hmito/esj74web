@@ -35,7 +35,7 @@ Important deadlines are as follows.
 
 You can register for the meeting at the link below.
 
-<a href="https://esj74.raku-con.com" target="_blank">**[Go to the ESJ73 online conference platform "Rakuraku-Conference"]**</a>
+<a href="https://esj74.raku-con.com" target="_blank">**[Go to the online conference platform "Rakuraku-Conference"]**</a>
 
 ||Early bird<br/>until 16th Feb. 13:00|Normal price<br/>after 19th Feb. 9:00|
 |---|---|---|
@@ -49,7 +49,7 @@ You can register for the meeting at the link below.
 - Please complete the registration and payment procedures as far as possible before the day of the meeting.
     - You will not be able to view or upload posters without paying the registration fee.
 - Non-members are welcome to attend the meeting as audience if they pay the registration fee.
-    - The registration fee is “free” for university undergraduates and below (including junior high and high school students) as audience, who can register on the conference platform after 6th Jan. 2027.
+    - The registration fee is “free” for university undergraduates and below (including junior high and high school students) as audience, who can register on the online conference plantform after 6th Jan. 2027.
 - Please also read [Other Notes](#Other-Notes) when registering.
 
 ## Application for Presentations and Sessions

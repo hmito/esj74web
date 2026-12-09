@@ -12,7 +12,7 @@ Please note that only currently available information regarding the presentation
 
 - All regular oral presentations must use the PCs provided at the venue. Presentations using personal laptops are not permitted.
 - **All Presenters must personally register their presentation files (e.g., PowerPoint) onto the presentation PC in advance.** Details will be updated around January.
-- If you wish, you can use the [Self On-Demand Streaming](#Self-On-Demand-Streaming) to record your presentation in advance and stream it on the conference platform.
+- If you wish, you can use the [Self On-Demand Streaming](#Self-On-Demand-Streaming) to record your presentation in advance and stream it on the online conference plantform.
 
 ## Symposia, Workshops, Forums
 
@@ -35,7 +35,7 @@ For important notes related to session proposals, please refer to [How to organi
 
 ## Self On-Demand Streaming
 
-At this conference, all regular oral presenters could utilize “Self On-Demand Streaming,” where they record their own presentations and stream them on the conference platform.
+At this conference, all regular oral presenters could utilize “Self On-Demand Streaming,” where they record their own presentations and stream them on the online conference plantform.
 
 - It covers all oral regular presentations. It cannot be used for any sessions.
 - It covers all regular oral presentations. It is not available for symposia, workshops, or forums.
@@ -46,10 +46,10 @@ At this conference, all regular oral presenters could utilize “Self On-Demand 
     - Format is MP4 only, with a maximum size of 500MB.
     - Please keep your presentation within the allotted time (oral presentation: 15 minutes) and do not exceed it significantly.
 - **Recording presentation at the conference venue is strictly prohibited in any form**. Please record individually either before or after the conference.
-- Uploading and streaming will be conducted on the conference platform “RakuRaku-Conference”.
+- Uploading and streaming will be conducted on the online conference plantform “RakuRaku-Conference”.
     - Uploads can be made at any time after 29th Jan. 2027 on the RakuRaku-Conference. There is no deadline for uploads, and replacements can be made at any time.
     - Only conference participants can view the streaming. It will be published with settings that prevent downloading.
-    - To make it clear at a glance whether streaming video is available, a marker will be added to the title when a video is uploaded on the conference platform.
+    - To make it clear at a glance whether streaming video is available, a marker will be added to the title when a video is uploaded on the online conference plantform.
 - Presenters shall bear full responsibility for any consequences arising from the content of their videos.
     - Online video streaming constitutes public transmission under copyright law. Please take care to avoid copyright violations and defamation issues.
     - When citing published works, always clearly indicate the source. If your presentation includes works owned by others, you must obtain permission from the copyright holder for streaming.

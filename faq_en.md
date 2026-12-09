@@ -21,9 +21,9 @@ However, non-members may be co-authors of presentations given by members.
 
 ### I want to invite non-members to my session. What should I do?
 
-For symposia, non-members can participate for free as invited speakers using the invited speaker system. However, the same non-member cannot be invited for two consecutive years. For details, please check [**Symposium Invited Speaker Program**](/regist_session_en#Symposium-Invited-Speaker-Program). Symposium invited speakers may also participate in other presentations and meetings, as well as view online content from the conference platform (RakuRaku-Conference).
+For symposia, non-members can participate for free as invited speakers using the invited speaker system. However, the same non-member cannot be invited for two consecutive years. For details, please check [**Symposium Invited Speaker Program**](/regist_session_en#Symposium-Invited-Speaker-Program). Symposium invited speakers may also participate in other presentations and meetings, as well as view online content from the online conference plantform (RakuRaku-Conference).
 
-Forums also have an invited speaker system. Invited speakers for forums can participate in that forum for free, but must pay the registration fee if participating in other sessions or events, or using the conference platform. For details, please check [here](/regist_session_en#Proposal-of-Forum).
+Forums also have an invited speaker system. Invited speakers for forums can participate in that forum for free, but must pay the registration fee if participating in other sessions or events, or using the online conference plantform. For details, please check [here](/regist_session_en#Proposal-of-Forum).
 
 For workshops, non-members cannot give presentations with an abstract. Please join the Ecological Society of Japan and apply as a regular member.
 
@@ -75,7 +75,7 @@ You can freely cancel or change your submitted information on the webpage before
 
 ### I selected an on-site poster presentation but am now unable to attend in person.
 
-If you requested an on-site presentation for your poster or junior poster but will not be attending in person, no specific action is required. However, **online presentation is mandatory** for all participants. Please ensure your poster is uploaded to the conference platform by the deadline. Should you also be unable to present online, please complete the presentation cancellation procedure as blow.
+If you requested an on-site presentation for your poster or junior poster but will not be attending in person, no specific action is required. However, **online presentation is mandatory** for all participants. Please ensure your poster is uploaded to the online conference plantform by the deadline. Should you also be unable to present online, please complete the presentation cancellation procedure as blow.
 
 ### I want to cancel my presentation. How should I do this?
 
