@@ -15,14 +15,14 @@ remarks:
 - <span style="color: red">**各セッションの開始・終了時刻や配置などが変更される場合があります。**</span>航空券や宿泊場所の予約等のための参考情報としてお使いください。
 - プログラムの詳細は生態学会の<a href="https://www.esj.ne.jp/meeting/abst/index.html" target = "_blank">大会講演要旨閲覧ページ</a>から閲覧可能です。各発表の要旨は現在準備中です。
 
-[**全体日程 PDF**](/media/スケジュール概要_ESJ73_20251215.pdf)
+[**全体日程 PDF**](/media/スケジュール概要_ESJ74_200261207.pdf)
 
-![全体日程 1](/media/スケジュール概要_ESJ73_20251215_1.png)
-![全体日程 2](/media/スケジュール概要_ESJ73_20251215_2.png)
+![全体日程 1](/media/スケジュール概要_ESJ74_200261207-1.png)
+![全体日程 2](/media/スケジュール概要_ESJ74_200261207-2.png)
 
 ## 口頭発表
 
-- 各講演の詳細については、<a href="https://esj.ne.jp/meeting/abst/73/oral_index.html" target = "_blank">大会講演要旨閲覧ページ</a>からご確認ください。
+- 各講演の詳細については、<a href="https://esj.ne.jp/meeting/abst/74/oral_index.html" target = "_blank">大会講演要旨閲覧ページ</a>からご確認ください。
 
 [**口頭発表プログラム PDF\[縦長\]**](/media/JP_ESJ73_oral_20251215_yoko.pdf)
 
