@@ -48,6 +48,4 @@ Free public Wi-Fi（<a href="https://www.toyamashi-kankoukyoukai.jp/wi-fi/" targ
 
 ## Recording for Streaming at the Venue
 
-In ESJ74, sessions and official events will be recorded for on-demand streaming. Please read and agree to the following before participating in conference events and sessions that will be available via on-demand streaming:
-
-- For programs intended for on-demand streaming, the projected screen will be recorded, and **the entire session, including the Q&A session, will be audio-recorded**.
+For conference sessions and events that will be made available through on-demand streaming, the presentation screen will be recorded and all audio, including the Q&A session, will be recorded. By participating, you acknowledge and consent to these recordings.
