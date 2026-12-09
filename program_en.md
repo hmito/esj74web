@@ -15,10 +15,10 @@ remarks:
 - <span style="color: red">**The start and end times and layout of sessions are subject to change.**</span> Please use this information as a reference when making reservations for airline tickets and accommodations.
 - Details of each presentation date and time are now available on the <a href="https://esj.ne.jp/meeting/abst/74/index-e.html" target = "_blank">Conference Abstract Viewing Page</a>. The abstract of each presentation is now under preparation.
 
-[**Download Schedule PDF**](/media/Timetable_en_ESJ73_20251215.pdf)
+[**Download Schedule PDF**](/media/スケジュール概要_en_ESJ74_200261207.pdf)
 
-![Schedule 1](/media/スケジュール概要_en_ESJ73_20251215_1.png)
-![Schedule 2](/media/スケジュール概要_en_ESJ73_20251215_2.png)
+![Schedule 1](/media/スケジュール概要_en_ESJ74_200261207-1.png)
+![Schedule 2](/media/スケジュール概要_en_ESJ74_200261207-2.png)
 
 ## Oral Sessions
 
