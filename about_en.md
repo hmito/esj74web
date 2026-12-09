@@ -11,7 +11,7 @@ remarks:
 The 74th Annual Meeting of the Ecological Society of Japan (ESJ74)
 
 **= Dates =**  
-Thu. 18th March - Sun. 21st March, 2027
+Thu. 18th March - Sun. 21st March, 2027  
 
 **= Venue =**  
 The meeting will be held at three separate venues. For detail, please see the [venue page](/venue_en).
@@ -24,19 +24,23 @@ The meeting will be held at three separate venues. For detail, please see the [v
 <a href="https://www.bunka-toyama.jp/kenminkaikan/access-parking/index.html" target="_blank">**\[Access\]**</a>  
 (All links lead to external sites)
 
+**<a href="https://esj74.raku-con.com" target="_blank">[the online conference platform (Rakuraku-Conference)]</a>**
+
+- For those who completed their registration by 27th Nov., please check your email for a message from the ESJ Help Desk (esj-desk@conf.bunken.co.jp) regarding your login information for the online conference platform.
+
 ## Meeting Format
 
 <!--セルフオンデマンド周りは大きく変わる可能性があるため、要確認-->
 
-- The meeting will be held in a hybrid format, primarily onsite, with the use of the conference platform (Rakuraku-Conference).
+- The meeting will be held in a hybrid format, primarily onsite, with the use of the online conference platform (Rakuraku-Conference).
 - For oral presentations and sessions (symposia, workshops), [all presentations with abstracts must be given on-site](/registinfo_en#Restrictions-on-Multiple-Presentations). Online presentations are not permitted.
     - If reasonable accommodations are required, please [contact us](/reasonable_accom_en) as early as possible so that we can consider individual arrangements.
 - There are two opportunities to present posters: online (mandatory) and onsite (optional).
-    - Online presentations will be conducted by uploading files to the conference platform. No core time is scheduled. From 14th Mar. onward, posters can be viewed and discussed at any time during the conference period (the viewing and commenting functions will remain available until 16th Apr.).
+    - Online presentations will be conducted by uploading files to the online conference platform. No core time is scheduled. From 14th Mar. onward, posters can be viewed and discussed at any time during the conference period (the viewing and commenting functions will remain available until 16th Apr.).
     - Core time will be scheduled for onsite poster presentations.
-- On-Demand Streaming will be available on the conference platform.
+- On-Demand Streaming will be available on the online conference platform.
     - All major events of the conference, symposia and workshops: The organizers will record and later publish them on the online platform.
-    - Oral presentations: Presenters may record their own presentations in advance or after the meeting and publish the videos on the conference platform as ["Self On-Demand Streaming"](/presentation_en#Self-On-Demand-Streaming).
+    - Oral presentations: Presenters may record their own presentations in advance or after the meeting and publish the videos on the online conference platform as ["Self On-Demand Streaming"](/presentation_en#Self-On-Demand-Streaming).
     - Poster presentations: All posters will be published online, and presenters may also upload explanatory videos they have recorded themselves.
 
 The availability of online participation is as follows. Please note that **real-time video streaming will not be provided** at this meeting.
@@ -57,10 +61,11 @@ The availability of online participation is as follows. Please note that **real-
 
 ## Schedule
 
-The detailed timetable will be released around early January. Please note that the schedule is not final and may be subject to change in the future due to organizational reasons.
+Please see [**program**](/program_en) for the detailed schedule.
 
 For information on registration and presentation submissions, please see [**Registration Overview**](/registinfo_en).
 
+<style> td, th {text-align: center}</style>
 <table>
 <colgroup>
 <col style="width: 16%" />
@@ -91,7 +96,7 @@ For information on registration and presentation submissions, please see [**Regi
 <td></td>
 </tr>
 <tr class="odd">
-<td colspan=2>Award Ceremony & Lectures</td>
+<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/prize_winners.html" target = "_blank">Award Ceremony & Lectures</a></td>
 <td></td>
 <td></td>
 <td></td>
@@ -125,7 +130,7 @@ For information on registration and presentation submissions, please see [**Regi
 <td></td>
 </tr>
 <tr class="even">
-<td colspan=2><a href="/regist_session_en">Symposia</a></td>
+<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/sympo_index.html" target = "_blank">Symposia</a></td>
 <td></td>
 <td>○</td>
 <td>○</td>
@@ -133,7 +138,7 @@ For information on registration and presentation submissions, please see [**Regi
 <td>○</td>
 </tr>
 <tr class="odd">
-<td colspan=2>Workshops</td>
+<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/jiyu_index.html" target = "_blank">Workshops</a></td>
 <td></td>
 <td>○</td>
 <td>○</td>
@@ -141,7 +146,7 @@ For information on registration and presentation submissions, please see [**Regi
 <td>○</td>
 </tr>
 <tr class="even">
-<td colspan=2>Forums</td>
+<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/forum_index.html" target = "_blank">Forums</a></td>
 <td></td>
 <td></td>
 <td>○</td>
@@ -149,7 +154,7 @@ For information on registration and presentation submissions, please see [**Regi
 <td>○</td>
 </tr>
 <tr class="odd">
-<td colspan=2>Oral sessions</td>
+<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/oral_index.html" target = "_blank">Oral sessions</a></td>
 <td></td>
 <td>○</td>
 <td>○</td>
@@ -157,7 +162,7 @@ For information on registration and presentation submissions, please see [**Regi
 <td>○</td>
 </tr>
 <tr class="even">
-<td rowspan=2>Poster sessions</td>
+<td rowspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/poster_index.html" target = "_blank">Poster sessions</a></td>
 <td>Online</td>
 <td colspan=5> From 14th Mar. onward (viewing and commenting available until 16th Apr.)</td>
 </tr>
@@ -170,7 +175,7 @@ For information on registration and presentation submissions, please see [**Regi
 <td>○</td>
 </tr>
 <tr class="odd">
-<td rowspan=2>Junior Poster</td>
+<td rowspan=2><a href = "/juniorposter">Junior Poster</a></td>
 <td>Online</td>
 <td colspan=5>From 14th Mar. onward (viewing and commenting available until 16th Apr.)</td>
 </tr>
@@ -191,7 +196,15 @@ For information on registration and presentation submissions, please see [**Regi
 <td>○</td>
 </tr>
 <tr class="odd">
-<td colspan=2>Public Lecture</td>
+<td colspan=2><a href = "/moai">Mentoring & meetup (Moai)</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td colspan=2><a href = "/public_lecture">Public Lecture</a></td>
 <td></td>
 <td></td>
 <td></td>
@@ -234,17 +247,9 @@ The Mixer will be held on the evening of 14th Mar. at the Kyoto International Co
 - More details will be announced later.
 -->
 
-## Wi-Fi connectivity
+## Reception & Venue Facilities
 
-Free public Wi-Fi (<a href="https://www.toyamashi-kankoukyoukai.jp/en/wi-fi/" target="_blank">TOYAMA Free Wi-Fi</a>) is available at all three venues; however, the connection may become unstable if a large number of participants connect at the same time. If you require an internet connection, please arrange your own alternative means of access, such as a mobile data connection.
-<!--ネットワークが会場側提供されている場合，以下の注意書きがあるとよいかも
-Free Wi-Fi is available at both venues. Please note that the quality or availability of the wireless network on the day of the event is not guaranteed.
-
-- **Yoshida-South Campus, Kyoto University:** <a href="https://www.eduroam.jp/en" target="_blank">eduroam</a> is generally available throughout the venue. Participants with an eduroam account may use this service. Please note that even if you do not have an eduroam account, the conference organizers will not provide any special assistance.
-- **Kyoto International Conference Center (ICC Kyoto):** Free Public Wi-Fi \(<a href="https://www.icckyoto.or.jp/en/facility-2/free-wifi/)\" target="_blank">ICCK_Public_WiFi</a> is available throughout the venue. Please note that each connection session is limited to 60 minutes.
-
-*This information is provided for reference regarding venue facilities only. The conference organizers cannot accommodate any requests or inquiries regarding Wi-Fi connectivity.*
--->
+For reception, cloak, and Wi-Fi etc., please see [Attendance Information](/attendance_en).
 
 ## Support for Participants with Children
 

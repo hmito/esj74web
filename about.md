@@ -22,6 +22,10 @@ remarks:
 <a href="https://maps.app.goo.gl/Jc81jKeVBiZuh3oH9" target="_blank">富山県民会館</a> / <a href="https://www.bunka-toyama.jp/kenminkaikan/access-parking/index.html" target="_blank">**\[アクセス\]**</a>  
 (いずれも外部サイトへリンクします)
 
+**<a href="https://esj74.raku-con.com" target="_blank">【大会プラットフォーム（らくらくカンファレンス）】</a>**
+
+- 2026年11月20日までに参加登録をされた方には、**大会プラットフォームへのログイン情報をメールにてお送りしています**。日本生態学会大会ヘルプデスク (esj-desk@conf.bunken.co.jp) からのメールをご確認ください。
+
 ## 開催形式
 
 <!--セルフオンデマンド周りは大きく変わる可能性があるため、要確認-->
@@ -55,10 +59,11 @@ remarks:
 
 ## スケジュール
 
-詳細なタイムテーブルは、12月末から1月上旬頃に公開予定です。なお、スケジュールは確定ではありません。**編成の都合で今後変更される可能性**もあります。
+詳細なタイムテーブルは、 [**プログラム**](/program) をご覧ください。
 
 参加・発表申込みについては [**各種申込み情報**](/registinfo) をご覧ください。
 
+<style> td, th {text-align: center}</style>
 <table>
 <colgroup>
 <col style="width: 16%" />
@@ -89,7 +94,7 @@ remarks:
 <td></td>
 </tr>
 <tr class="odd">
-<td colspan=2>授賞式・受賞講演</td>
+<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/prize_winners.html" target = "_blank">授賞式・受賞講演</a></td>
 <td></td>
 <td></td>
 <td></td>
@@ -123,7 +128,7 @@ remarks:
 <td></td>
 </tr>
 <tr class="even">
-<td colspan=2>シンポジウム</td>
+<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/sympo_index.html" target = "_blank">シンポジウム</a></td>
 <td></td>
 <td>○</td>
 <td>○</td>
@@ -131,7 +136,7 @@ remarks:
 <td>○</td>
 </tr>
 <tr class="odd">
-<td colspan=2>自由集会</td>
+<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/jiyu_index.html" target = "_blank">自由集会</a></td>
 <td></td>
 <td>○</td>
 <td>○</td>
@@ -139,7 +144,7 @@ remarks:
 <td>○</td>
 </tr>
 <tr class="even">
-<td colspan=2>フォーラム</td>
+<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/forum_index.html" target = "_blank">フォーラム</a></td>
 <td></td>
 <td></td>
 <td>○</td>
@@ -147,7 +152,7 @@ remarks:
 <td>○</td>
 </tr>
 <tr class="odd">
-<td colspan=2>口頭発表･英語口頭発表</td>
+<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/oral_index.html" target = "_blank">口頭発表･英語口頭発表</a></td>
 <td></td>
 <td>○</td>
 <td>○</td>
@@ -155,7 +160,7 @@ remarks:
 <td>○</td>
 </tr>
 <tr class="even">
-<td rowspan=2>ポスター発表</td>
+<td rowspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/poster_index.html" target = "_blank">ポスター発表</a></td>
 <td>オンライン</td>
 <td colspan=5>3月14日～（閲覧・コメント機能は4月16日まで利用可能）</td>
 </tr>
@@ -168,7 +173,7 @@ remarks:
 <td>○</td>
 </tr>
 <tr class="odd">
-<td rowspan=2>ジュニアポスター</td>
+<td rowspan=2><a href = "/juniorposter">ジュニアポスター</a></td>
 <td>オンライン</td>
 <td colspan=5>3月14日～（閲覧・コメント機能は4月16日まで利用可能）</td>
 </tr>
@@ -189,7 +194,15 @@ remarks:
 <td>○</td>
 </tr>
 <tr class="odd">
-<td colspan=2>公開講演会</td>
+<td colspan=2><a href = "/moai">メンタリング＆meetup(モアイ)</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td colspan=2><a href = "/public_lecture">公開講演会</a></td>
 <td></td>
 <td></td>
 <td></td>
@@ -232,13 +245,9 @@ remarks:
 - 詳細は後日掲載します。
 -->
 
-## 会場のWi-Fi環境
+## 受付・会場設備
 
-3会場では、無料の公共無線LAN（<a href="https://www.toyamashi-kankoukyoukai.jp/wi-fi/" target="_blank">TOYAMA Free Wi-Fi</a>）が提供されていますが、多数の参加者が同時に接続すると通信が不安定となる場合があります。ネットワーク環境が必要な方は、各自でモバイル回線等の代替手段をご準備ください。
-
-<!--ネットワークが会場側提供されている場合，以下の注意書きがあるとよいかも　ESJ74では，もともと公共Wifiの通信が劣悪で使用非推奨の胸を記述しているため、さらなる注意書きは不要と判断して除外
-※ 本情報は、施設の設備について案内するものであり、当日の接続環境について保証するものではありません。大会側ではWi-Fi環境に関するいかなる要望に対してもお答えいたしかねます。
--->
+受付、クローク、Wi-Fi等については、[参加にあたって](/attendance)をご覧ください。
 
 ## 育児支援
 

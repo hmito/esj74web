@@ -13,7 +13,7 @@ This page summarizes information and points to note when participating.
 ## Registration
 
 - All participants need to wear their name badges at all times while at the venue.
-- Please **download and print your name badge from the conference platform Rakuraku-Conference** in advance. You can download from "Issue Certificates" page on Rakuraku-Conference. Participants who have brought their name badges do not need to check in at the registration desk.
+- Please **download and print your name badge from the online conference platform Rakuraku-Conference** in advance. You can download from "Issue Certificates" page on Rakuraku-Conference. Participants who have brought their name badges do not need to check in at the registration desk.
     - If you forget your name badge, please present the digital version of your name badge or participation certificate (available for download from "Issue Certificates" page on Rakuraku-Conference) on your mobile device or PC screen at the registration desk. You will be provided with a designated paper insert. Please write your name on it, place it inside a badge holder, and wear it at all times.
 
 ![](/media/name_badge_en.png)
@@ -42,7 +42,7 @@ This page summarizes information and points to note when participating.
 
 ## Wi-Fi Connectivity
 
-Free public Wi-Fi（<a href="https://www.toyamashi-kankoukyoukai.jp/wi-fi/" target="_blank">TOYAMA Free Wi-Fi</a> ）is available at all three venues; however, the connection may become unstable if a large number of participants connect at the same time. If you require an internet connection, please arrange your own alternative means of access, such as a mobile data connection.
+Free public Wi-Fi（<a href="https://www.toyamashi-kankoukyoukai.jp/wi-fi/" target="_blank">TOYAMA Free Wi-Fi</a>）is available at all three venues; however, the connection may become unstable if a large number of participants connect at the same time. If you require an internet connection, please arrange your own alternative means of access, such as a mobile data connection.
 
 *This information is provided for reference regarding venue facilities only. The conference organizers cannot accommodate any requests or inquiries regarding Wi-Fi connectivity.*
 
