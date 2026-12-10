@@ -11,86 +11,65 @@ remarks:
 
 We provide information regarding the presentations here.
 
-## Oral Presentations
+## Oral Presentation
 
-- **All presentations must use the PCs provided at the venue**. Presentations using personal laptops are not permitted.
-    - The operating system of the presentation PC runs **Windows 11**, and presentations can be made from **PowerPoint files or PDFs**.
-    - Videos can be played if they are in MP4 format. Other formats are not guaranteed.
-- **Presenters must register their PowerPoint or PDF files or other presentation data on the presentation PC in advance in the speaker ready room (East wing of the Academic Center Bldg at Kyoto Univ., 共東12).**
-    - Please prepare a USB flash drive or CD-R containing the presentation file and come to the speaker ready room.
-    - Oral presenters must submit their presentation files **during the designated submission times for each presentation day**.
-        - Presentations on 11th Mar.: 12:00–14:00 on 11th
-        - Presentations on 12th Mar.: 10:00–12:00 on 12th
-        - Presentations on 13th Mar.: 10:00–12:00 on 13th
-    - Presenters in the research field “Wildlife Trade”, "Extended Phenotype", and "Human Dimensions" must submit their presentation files between 10:00 and 12:00 on **12th Mar**.
-    - After submitting the presentation file, it may be replaced as long as it is within the submission period.
-
-![](/media/speaker_ready_room.png)
-
-- The total presentation time is 15 minutes: 12 minutes for the presentation and 3 minutes for the Q&A session. Please be punctual: 1, 2, and 3 bells will be rung at 10, 12, and 14 minutes and 30 seconds; for video performances, three bells will be rung at 2 minutes and 30 seconds after the start of the Q&A session.
-- The venue’s screen and projector support a **4:3 aspect ratio**. If the presentation is created in **16:9 widescreen**, text may become small, or some content may not be displayed.
-- For oral presentations, the previous speaker will be asked to chair the next presentation, including English sessions. The first chairperson will be assigned by the room attendant.
-- If you wish, you can use the [Self On-Demand Streaming](#Self-On-Demand-Streaming) to record your presentation in advance and stream it on the conference platform.
+- All oral presentations in the Regular Presentations category, including those in English Sessions, must use the presentation PCs provided at the venue. Presentations using personal laptops are not permitted.
+- **Presenters are expected to submit their presentation files (e.g., PowerPoint files) in advance at the presentation file submission desk at the venue.** Details of the submission hours and procedures will be provided around January.
+- Presenters who wish to do so may record their presentations before or after the conference and make the recordings available on the conference platform through [Self On-Demand Streaming](#Self-On-Demand-Streaming).
+- Oral presentations are organized into Regular Sessions and English Sessions. Presentations in English are also welcome in Regular Sessions. However, Regular Sessions are organized by research field; room assignments and time slots will not be adjusted based on presentation language.
+- To facilitate interaction with invited speakers from abroad, international students, and other participants who do not understand Japanese, we encourage presentations in English or the use of English alongside Japanese.
 - Please also refer to the [Guidelines on the Use of Generative AI](#Guidelines-on-the-Use-of-Generative-AI).
-
-### Gift for Presenters in English Oral Sessions
-
-- Gifts for English presenters will be distributed. After your presentation, please receive a voucher at the presentation venue and come to the reception desk as soon as possible to exchange it for your gift. Please note that gift exchange is available only during the conference period, and requests after the conference has ended cannot be accommodated.
 
 ### Self On-Demand Streaming
 
-At this conference, all oral presenters can utilize “Self On-Demand Streaming,” where they record their own presentations and stream them on the online conference platform.
+Presenters of oral presentations in the Regular Presentations category (including English oral presentations) may use “Self On-Demand Streaming” to record their own presentations and make the videos available for on-demand viewing on the conference platform.
 
-- This applies to all oral presentations.
-    - The option to upload "explanatory videos", previously available for poster presentations, has been extended to oral presentations as well.
-- The use of Self On-Demand Streaming is **optional**. It is not mandatory for presentations.
-    - We do not permit online-only presentations. **If you cancel your on-site presentation, you will also be unable to use Self On-Demand Streaming**.
-- You may only upload one video containing content equivalent to the presentation given on the day.
-    - Format is MP4 only, with a maximum size of 500MB.
-    - Please keep your presentation within the allotted time (oral presentation: 15 minutes) and do not exceed it significantly.
-- **Recording presentations at the conference venue is strictly prohibited in any form**. Please record individually either before or after the conference.
-- Uploading and streaming will be conducted on the online conference platform “RakuRaku-Conference”.
-    - Uploads can be made at any time after 30th Jan. 2026 on the RakuRaku-Conference. There is no deadline for uploads, and replacements can be made at any time.
-    - Only conference participants can view the streaming. It will be published with settings that prevent downloading.
-    - To make it clear at a glance whether streaming video is available, a marker will be added to the title when a video is uploaded on the online conference platform.
-- Presenters shall bear full responsibility for any consequences arising from the content of their videos.
-    - Online video streaming constitutes public transmission under copyright law. Please take care to avoid copyright violations and defamation issues.
-    - When citing published works, always clearly indicate the source. If your presentation includes works owned by others, you must obtain permission from the copyright holder for streaming.
+- All oral presentations in the Regular Presentations category are eligible. This service is not available for symposia, workshops, forums, or other organized sessions.
+    - The option to upload an “explanatory video,” previously available for poster presentations, has been extended to oral presentations.
+- Self On-Demand Streaming is **optional**. Presenters are not required to upload a video.
+    - Online-only presentations are not permitted. **If you cancel your on-site presentation, you cannot use Self On-Demand Streaming either.**
+- You may upload only one video, with content and duration comparable to your on-site presentation.
+    - Videos must be in MP4 format and no larger than 500 MB.
+    - Please ensure that your video does not substantially exceed the allotted presentation time (15 minutes for oral presentations).
+- **You cannot record your presentation at the conference venue for streaming.** Please record your video yourself before or after the conference.
+- Videos will be uploaded and made available on the conference platform, “RakuRaku-Conference.”
+    - Video uploads are scheduled to begin on January 29, 2027. The final dates and times for uploading or replacing videos will be announced later.
+    - On-demand videos will be available for viewing until April 16, 2027. Viewing is limited to conference participants, and the videos are expected to be made available with the download function disabled.
+    - Presentations with videos are expected to be marked on the conference platform so that their availability is easy to identify.
+- Presenters are responsible for any consequences arising from the content of their videos.
+    - Making a video available online constitutes a public transmission under copyright law. Please take care to avoid copyright infringement and defamation.
+    - If your video includes works created by others, check whether their use qualifies as lawful quotation or another exception. Where permission is required, obtain it from the copyright holder for use that includes online video distribution. Always identify the source when quoting.
 
 ## Poster Presentation
 
-- Two opportunities for poster presentations are provided: an online poster session and an onsite (in-person) poster session.
-All presenters must participate in the online poster presentation.
-The onsite poster session is available only to those who selected the onsite option at the time of abstract submission.
-- For information regarding Junior Posters, please refer to the Junior Poster page.
+Two opportunities for poster presentations are provided: an online poster session and an onsite (in-person) poster session. **All presenters must participate in the online poster presentation.** The onsite poster session is available only to those who selected the onsite option at the time of abstract submission. Onsite poster presentations will be held over **four days, from March 18 (Thu.) to March 21 (Sun.)**, at the Toyama International Conference Center and Toyama Shimin Plaza.
+
+For information regarding Junior Posters, please refer to the [Junior Poster page](/juniorposter) (Japanese text only).
 
 ### Poster Preparation
 
 - The poster for the **online session** must consist of one A0-size poster (portrait or landscape orientation).
-    - Please prepare the poster in PDF format.
-    - Do not embed audio or video files within the PDF.
-    - The maximum file size is 5 MB.
-    - To ensure smooth display on the platform, a file size of 1 MB or less is recommended.
-- The posters for the **onsite sessions** must fit within the display boards, which are sized to accommodate an A0 portrait poster (approximately 210 cm (H) × 90 cm (W)).
+    - Please prepare the poster in PDF format. Do not embed audio or video files within the PDF.
+    - The maximum file size is 5 MB. To ensure smooth display on the platform, a file size of 1 MB or less is recommended.
+- The posters for the **onsite sessions** must fit within the display boards, which are sized to accommodate an A0 portrait poster (approximately 210 cm (H) x 90 cm (W)).
     - Presenters may use the allotted board space freely.
-    - You may use a format different from your online poster (e.g., multiple A4 sheets).
+    - You may use a format different from your online poster (e.g., multiple A4 sheets). However, posters must not extend beyond the board.
 - We encourage presenters to be considerate of attendees who may not understand Japanese.
-    - Suggestions include providing both Japanese and English summaries or preparing both English and Japanese version of the poster.
-    - If you prepare both Japanese and English version:
-        - For the online presentation, you may upload two pages in a single PDF (e.g., A0 Japanese + A0 English).
-        - The file size limit remains 5 MB for the entire PDF.
+    - Suggestions include providing both Japanese and English summaries or preparing both Japanese and English versions of the poster.
+    - **If you prepare both Japanese and English versions**, you may upload two pages in a single PDF (e.g., A0 Japanese + A0 English) for the online presentation. The file size limit remains 5 MB for the entire PDF.
+    - **If you apply for the Poster Award, please place the poster to be evaluated on the first page of the PDF.**
     - Presenters who selected English as their presentation language must prepare their poster in English.
 - Presenters may optionally upload the following materials:
-    1. Graphical Abstract (JPEG)
+    1. **Graphical Abstract (JPEG)**
         - This will be used as a thumbnail on the online conference platform.
-        - Please provide a 1200 × 1200 pixel JPEG image that visually represents your research.
-        Illustrations, diagrams, or photographs of study organisms are acceptable.
-        The key purpose is to create an engaging, eye-catching visual that invites attendees to view your poster.
-    2. Supplementary Materials (PDF)
+        - Please provide a 1200 x 1200 pixel JPEG image that visually represents your research.
+        - Illustrations, diagrams, or photographs of study organisms are acceptable.
+        - The key purpose is to create an engaging, eye-catching visual that invites attendees to view your poster.
+    2. **Supplementary Materials (PDF)**
         - Additional figures, data, or documents may be included as supplementary materials.
         - Include them as additional pages within the same PDF after the main poster.
         - The total file size (poster + supplementary materials) must not exceed 5 MB.
-    3. Explanation Videos (MP4)
+    3. **Explanation Videos (MP4)**
         - Up to two video files may be uploaded.
         - Each video must be:
             - 5 minutes or shorter
@@ -101,58 +80,43 @@ The onsite poster session is available only to those who selected the onsite opt
 
 ### Online Poster Presentation
 
-- The online poster viewing period is scheduled for 8th–15th Mar.
-    - All poster presenters must upload their posters by 7th Mar. at 23:59.
-    - Poster upload will be available at any time on the online conference platform “Rakuraku Conference” starting 30th Jan. 2026.
-    - Poster files may be replaced or updated at any time.
+- Online posters are scheduled to become available for viewing **from 00:00 on 13th Mar. (Sat.)**.
+    - **All poster presenters must upload their posters by 23:59 on 12th Mar. (Fri.).** Posters not uploaded by this deadline may be excluded from the Poster Award evaluation.
+    - Poster upload will be available at any time on the online conference platform “Rakuraku Conference” starting 29th Jan. 2026.
+    - **Poster files may be replaced or updated after uploading. However, the version evaluated for the Poster Award will be the one viewed by each judge at the time of evaluation.** Please note that judges may evaluate different versions if a poster is updated during the evaluation period.
+- **The Poster Award evaluation will be conducted online from March 13 (Sat.) to March 16 (Tue.).** The main evaluation days are March 15 (Mon.) and 16 (Tue.), while March 13 (Sat.) and 14 (Sun.) are reserved as optional evaluation days.
+    - **Only the main poster (the first page of the PDF) will be evaluated for the Poster Award.** Graphical abstracts, supplementary materials, explanation videos, and Q&A sessions are not included in the evaluation.
 - There will be no core time or designated discussion session for the online poster presentation.
     - Please communicate with participants using the comment function provided on the platform.
+    - Online Q&A may be used as supplementary information for the Poster Award evaluation, but the Q&A itself will not be evaluated.
     - If you wish to give a live explanation online, please arrange your own online meeting system, such as Zoom.
-    - Access to posters and explanatory videos will be limited to registered participants only.
-- Posters will be displayed in a format that prevents viewers from downloading the file or copying text.
+- Access to posters and explanatory videos will be limited to registered participants only. Posters will be displayed in a format that prevents viewers from downloading the file or copying text.
 
-## Onsite Poster Presentation
+### Onsite Poster Presentation
 
-- The poster venue will open at:
-    - 11:00 on March 14
-    - 9:00 on March 15
-- Onsite presenters must mount their posters as follows:
-    - Presenters on March 14: Please put up your poster between 11:00 and 12:00.
-    - Presenters on March 15: Please put up your poster between 9:00 and 10:00.
-- Poster boards will display a number tag showing the poster number (e.g., P1-001, P2-001).
-- Please locate the board with your corresponding number tag and mount your poster there.
-- Please bring your own thumbtacks for mounting your poster.
-- Thumbtacks tend to be in short supply at nearby shops during the conference, so please prepare them in advance.
-- For onsite presentations, a core time will be scheduled on Day 4 or Day 5 of the conference (March 14, 15) from 12:00 to 14:00.
-    - Presentations with odd-numbered poster IDs will have core time during the first hour (12:00–13:00).
-    - Presentations with even-numbered poster IDs will have core time during the second hour (13:00–14:00).
-- During core time, presenters should stand by their posters and give explanations to attendees.
-- Poster removal times:
-    - Presenters on March 14 must remove their posters by 19:30 on the same day.
-    - Presenters on March 15 must remove their posters by 17:00 on the same day.
-- The poster that receives the Best Poster Award will be displayed in a designated area from 19:30 on March 14 until 14:00 on March 15.
+- Onsite poster presentations will be held **from March 18 (Thu.) to March 21 (Sun.)** at the Toyama International Conference Center and Toyama Shimin Plaza.
+    - Each presenter's presentation date and venue will be specified in the conference program.
+    - **Presenters must mount their posters before the core time begins (12:00) on their presentation day and remove them by 17:00 on the same day.**
+    - Poster boards will display a board number (e.g., PA-001, PC-001). Each poster presentation has an ID (e.g., PA1-001, PC4-001), in which the digit immediately after the letters (1-4) indicates the presentation day (Day 1-4). Removing this digit gives the corresponding board number. Please locate the board matching your presentation ID and mount your poster there.
+    - Please bring your own thumbtacks for mounting your poster.
+    - Thumbtacks tend to be in short supply at nearby shops during the conference, so please prepare them in advance.
+- For onsite presentations, **a core time will be scheduled on each presentation day from 12:00 to 14:00**.
+    - **Presentations with odd numbers in the last three digits of their poster IDs will have core time during the first hour (12:00-13:00), and those with even numbers during the second hour (13:00-14:00).**
+    - During core time, presenters should stand by their posters and give explanations to attendees.
+- The Poster Award evaluation will be based solely on the online posters reviewed during the pre-conference evaluation period. Onsite presentations and Q&A sessions will not be included in the evaluation.
 
 ## Symposia, Workshops, Forums
 
+For important notes related to session proposals, please refer to [How to organize Sessions](/regist_session_en#How-to-organize-Sessions).
+
+- Organizers of symposia, workshops, and forums can freely adjust the presentation schedule within the allotted time.
 - For symposia, workshops, and forums, presentation PCs will not be prepared at the venue. **Presenters or organizers are required to bring their own PCs for presentations**.
-    - No file submission is required at the Speaker Ready Room. Please confirm with the organizer if you need to bring your own laptop.
-    - HDMI is used for connecting to the projector. If you do not have an HDMI conversion adapter, please prepare one in advance.
-- The conference organizing committee will not provide a Wi-Fi environment specifically for sessions. Session organizers are required to prepare their own Wi-Fi if needed.
-    - For details about the venue’s Wi-Fi environment, please refer to [**this page**](/attendance_en#Wi-Fi-Connectivity).
-- At most venues, the tables and chairs in the audience seating area are fixed to the floor. Please be aware of this when planning discussions etc. Additionally, microphones will be set up in each venue, with a minimum of two.
-- If the organizer requests it, the presentation will be recorded by a contractor.
-    - To prevent troubles for recording, all recording tasks will be handled by the contractor. Organizers cannot perform the recording. The [Self On-Demand Streaming](#Self-On-Demand-Streaming) prepared for oral presentations is not available.
-    - Recording will be conducted using cameras provided by the contractor installed at the venue, so the venue layout and speakers' faces will be visible during recording.
-    - For Q&A and discussions, only content spoken through the microphone can be recorded.
-- Please also refer to the [Guidelines on the Use of Generative AI](#Guidelines-on-the-Use-of-Generative-AI).
-
-## Guidelines on the Use of Generative AI
-
-- If generative AI tools (e.g., large language models such as ChatGPT) are used in the preparation of posters, presentations or in data analysis, **presenters must clearly state the scope of their use** (e.g., illustration generation, assistance with data processing).
-    - Minor uses that do not substantially affect the content of the poster — such as stylistic refinement, proofreading, or checking for typographical errors — do not require disclosure.If generative AI is used only for such minor purposes, disclosure may be omitted.
-- The authors bear full responsibility for the final content of the presentation, including any parts generated or assisted by AI.
-    - Generative AI may not be listed as an author.
-
-Example of the statement:
-
-    Generative AI provided by Company A (model name) was used for illustration generation and assistance with data analysis in the preparation of this poster.
+- HDMI is used for connecting to the projector. If you do not have an HDMI conversion adapter, please prepare one in advance.
+- Wired LAN network connections are available at all venues when required for sessions. [Wireless LAN](/about_en#Wi-Fi-connectivity) is also available for sessions assigned to the International Conference Hall. Please note, however, that we cannot accommodate requests for venue assignments or changes.
+- If requested by the organizer, the presentation will be recorded by a contractor.
+    - To avoid problems during recording, all recording tasks will be handled by the contractor. Organizers cannot perform the recording. The [Self On-Demand Streaming](#Self-On-Demand-Streaming) prepared for oral presentations is not available.
+    - The recording will be done using a camera operated by the contractor.
+    - The recording will include only the slide images projected on the screen and the audio; the audience or the venue itself will not be filmed.
+    - The audio recording will capture only speech spoken through the microphone. Any questions or discussion not spoken through the microphone will not be recorded.
+- Each session room will be equipped with one microphone for the presenter, one for the session chair, and at least one for the room assistant.
+- For symposia and forums, one assistant will be assigned to each room. Please instruct them as needed regarding timekeeping, lighting control, microphone operation, and other tasks. No assistants will be assigned to workshops. Organizers are therefore requested to share responsibilities for lighting control, microphone operation, and other tasks as appropriate.
