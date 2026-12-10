@@ -59,7 +59,7 @@ Maps of the venues can be downloaded in PDF format from the links below.
 
 Transportation options to the venues include local buses and trams, or on foot. The main routes are outlined below. Please note that pre-paid IC travel card (e.g., Suica, ICOCA) acceptance varies depending on transportation options.
 
-![venue access map](/media/toyama_map_en.png)
+![venue access map](/media/会場へのアクセス（英語版）.png)
 
 ### Access to Toyama International Conference Center and Toyama Shimin Plaza
 
