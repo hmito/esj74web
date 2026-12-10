@@ -6,13 +6,15 @@ multi_language: true
 
 # Guidelines for Presentations
 
-Please note that only currently available information regarding the presentations is provided here. **More detailed information will to be updated around January**.
+Please note that only currently available information regarding the presentations is provided here. **More detailed information will be updated around January**.
 
 ## Oral Presentation
 
-- All regular oral presentations must use the PCs provided at the venue. Presentations using personal laptops are not permitted.
-- **All Presenters must personally register their presentation files (e.g., PowerPoint) onto the presentation PC in advance.** Details will be updated around January.
-- If you wish, you can use the [Self On-Demand Streaming](#Self-On-Demand-Streaming) to record your presentation in advance and stream it on the conference platform.
+- All oral presentations in the Regular Presentations category, including those in English Sessions, must use the presentation PCs provided at the venue. Presentations using personal laptops are not permitted.
+- **Presenters are expected to submit their presentation files (e.g., PowerPoint files) in advance at the presentation file submission desk at the venue.** Details of the submission hours and procedures will be provided around January.
+- Presenters who wish to do so may record their presentations before or after the conference and make the recordings available on the conference platform through [Self On-Demand Streaming](#Self-On-Demand-Streaming).
+- Oral presentations are organized into Regular Sessions and English Sessions. Presentations in English are also welcome in Regular Sessions. However, Regular Sessions are organized by research field; room assignments and time slots will not be adjusted based on presentation language.
+- To facilitate interaction with invited speakers from abroad, international students, and other participants who do not understand Japanese, we encourage presentations in English or the use of English alongside Japanese.
 
 ## Symposia, Workshops, Forums
 
@@ -20,47 +22,43 @@ For important notes related to session proposals, please refer to [How to organi
 
 - Organizers of symposia, workshops, and forums can freely adjust the presentation schedule within the allotted time.
 - For symposia, workshops, and forums, presentation PCs will not be prepared at the venue. **Presenters or organizers are required to bring their own PCs for presentations**.
-- Wired LAN network connections are available at all venues when required for sessions. Wireless LAN is also available for events assigned to the International Conference Hall. Please note, however, that we cannot accommodate requests for venue assignments or changes.
-- If the organizer requests it, the presentation will be recorded by a contractor.
-    - To prevent troubles for recording, all recording tasks will be handled by the contractor. Organizers cannot perform the recording. The [Self On-Demand Streaming](#Self-On-Demand-Streaming) prepared for oral presentations is not available.
-    - The recording will be done using a camera installed by a professional operator in the venue.
+- HDMI is used for connecting to the projector. If you do not have an HDMI conversion adapter, please prepare one in advance.
+- Wired LAN network connections are available at all venues when required for sessions. [Wireless LAN](/about_en#Wi-Fi-connectivity) is also available for sessions assigned to the International Conference Hall. Please note, however, that we cannot accommodate requests for venue assignments or changes.
+- If requested by the organizer, the presentation will be recorded by a contractor.
+    - To avoid problems during recording, all recording tasks will be handled by the contractor. Organizers cannot perform the recording. The [Self On-Demand Streaming](#Self-On-Demand-Streaming) prepared for oral presentations is not available.
+    - The recording will be done using a camera operated by the contractor.
     - The recording will include only the slide images projected on the screen and the audio; the audience or the venue itself will not be filmed.
-    - The audio recording will capture only speech spoken through the microphone. Any questions or discussion not spoken through the microphone will not be recorded
-<!-- 
-    - HDMI is used for connecting to the projector. If you do not have an HDMI conversion adapter, please prepare one in advance.
-- The conference organizing committee will not provide a Wi-Fi environment specifically for sessions. Session organizers are required to prepare their own Wi-Fi if needed. 
-    - For details about the venue’s Wi-Fi environment, please refer to [**this page**](/about_en#Wi-Fi-connectivity).
-- At most venues, the tables and chairs in the audience seating area are fixed to the floor. Please be aware of this when planning discussions etc.
--->
+    - The audio recording will capture only speech spoken through the microphone. Any questions or discussion not spoken through the microphone will not be recorded.
+- Each session room will be equipped with one microphone for the presenter, one for the session chair, and at least one for the room assistant.
+- For symposia and forums, one assistant will be assigned to each room. Please instruct them as needed regarding timekeeping, lighting control, microphone operation, and other tasks. No assistants will be assigned to workshops. Organizers are therefore requested to share responsibilities for lighting control, microphone operation, and other tasks as appropriate.
 
 ## Self On-Demand Streaming
 
-At this conference, all regular oral presenters could utilize “Self On-Demand Streaming,” where they record their own presentations and stream them on the conference platform.
+Presenters of oral presentations in the Regular Presentations category (including English oral presentations) may use “Self On-Demand Streaming” to record their own presentations and make the videos available for on-demand viewing on the conference platform.
 
-- It covers all oral regular presentations. It cannot be used for any sessions.
-- It covers all regular oral presentations. It is not available for symposia, workshops, or forums.
-    - The option to upload "explanatory videos", previously available for poster presentations, has been extended to oral presentations as well.
-- The use of Self On-Demand Streaming is **optional**. It is not mandatory for presentations.
-    - We do not permit online-only presentations. **If you cancel your on-site presentation, you will also be unable to use Self On-Demand Streaming**.
-- You may only upload one video containing content equivalent to the presentation given on the day.
-    - Format is MP4 only, with a maximum size of 500MB.
-    - Please keep your presentation within the allotted time (oral presentation: 15 minutes) and do not exceed it significantly.
-- **Recording presentation at the conference venue is strictly prohibited in any form**. Please record individually either before or after the conference.
-- Uploading and streaming will be conducted on the conference platform “RakuRaku-Conference”.
-    - Uploads can be made at any time after 29th Jan. 2027 on the RakuRaku-Conference. There is no deadline for uploads, and replacements can be made at any time.
-    - Only conference participants can view the streaming. It will be published with settings that prevent downloading.
-    - To make it clear at a glance whether streaming video is available, a marker will be added to the title when a video is uploaded on the conference platform.
-- Presenters shall bear full responsibility for any consequences arising from the content of their videos.
-    - Online video streaming constitutes public transmission under copyright law. Please take care to avoid copyright violations and defamation issues.
-    - When citing published works, always clearly indicate the source. If your presentation includes works owned by others, you must obtain permission from the copyright holder for streaming.
+- All oral presentations in the Regular Presentations category are eligible. This service is not available for symposia, workshops, forums, or other organized sessions.
+    - The option to upload an “explanatory video,” previously available for poster presentations, has been extended to oral presentations.
+- Self On-Demand Streaming is **optional**. Presenters are not required to upload a video.
+    - Online-only presentations are not permitted. **If you cancel your on-site presentation, you cannot use Self On-Demand Streaming either.**
+- You may upload only one video, with content and duration comparable to your on-site presentation.
+    - Videos must be in MP4 format and no larger than 500 MB.
+    - Please ensure that your video does not substantially exceed the allotted presentation time (15 minutes for oral presentations).
+- **You cannot record your presentation at the conference venue for streaming.** Please record your video yourself before or after the conference.
+- Videos will be uploaded and made available on the conference platform, “RakuRaku-Conference.”
+    - Video uploads are scheduled to begin on January 29, 2027. The final dates and times for uploading or replacing videos will be announced later.
+    - On-demand videos will be available for viewing until April 16, 2027. Viewing is limited to conference participants, and the videos are expected to be made available with the download function disabled.
+    - Presentations with videos are expected to be marked on the conference platform so that their availability is easy to identify.
+- Presenters are responsible for any consequences arising from the content of their videos.
+    - Making a video available online constitutes a public transmission under copyright law. Please take care to avoid copyright infringement and defamation.
+    - If your video includes works created by others, check whether their use qualifies as lawful quotation or another exception. Where permission is required, obtain it from the copyright holder for use that includes online video distribution. Always identify the source when quoting.
 
 ## Poster Presentation
 
 Two opportunities for poster presentations are provided: an online poster session and an onsite (in-person) poster session. **All presenters must participate in the online poster presentation.** The onsite poster session is available only to those who selected the onsite option at the time of abstract submission.
 
-Onsite poster presentations will be held over **four days, from March 18 (Thu.) to March 21 (Sun.)**, at the Toyama International Conference Center and Toyama Civic Plaza.
+Onsite poster presentations will be held over **four days, from March 18 (Thu.) to March 21 (Sun.)**, at the Toyama International Conference Center and Toyama Shimin Plaza.
 
-For information regarding Junior Posters, please refer to the Junior Poster page.
+For information regarding Junior Posters, please refer to the [Junior Poster page](/juniorposter) (Japanese text only).
 
 ### Poster Preparation
 
@@ -110,7 +108,7 @@ For information regarding Junior Posters, please refer to the Junior Poster page
 
 ### Onsite Poster Presentation
 
-- Onsite poster presentations will be held **from March 18 (Thu.) to March 21 (Sun.)** at the Toyama International Conference Center and Toyama Civic Plaza.
+- Onsite poster presentations will be held **from March 18 (Thu.) to March 21 (Sun.)** at the Toyama International Conference Center and Toyama Shimin Plaza.
     - Each presenter's presentation date and venue will be specified in the conference program.
     - **Presenters must mount their posters before the core time begins (12:00) on their presentation day and remove them by 17:00 on the same day.**
     - Poster boards will display a board number (e.g., PA-001, PC-001). Each poster presentation has an ID (e.g., PA1-001, PC4-001), in which the digit immediately after the letters (1-4) indicates the presentation day (Day 1-4). Removing this digit gives the corresponding board number. Please locate the board matching your presentation ID and mount your poster there.
