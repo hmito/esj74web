@@ -198,7 +198,7 @@ remarks:
 <td></td>
 <td></td>
 <td></td>
-<td></td>
+<td>○</td>
 <td></td>
 </tr>
 <tr class="even">

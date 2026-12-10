@@ -200,7 +200,7 @@ For information on registration and presentation submissions, please see [**Regi
 <td></td>
 <td></td>
 <td></td>
-<td></td>
+<td>○</td>
 <td></td>
 </tr>
 <tr class="even">
