@@ -34,13 +34,13 @@ remarks:
 
 ## ポスター
 
-![公開講演会ポスター（表面）](./media/public_lecture_poster_1.png)
-![公開講演会ポスター（裏面）](./media/public_lecture_poster_2.png)
+![公開講演会ポスター（表面）](/media/public_lecture_poster_1.png)
+![公開講演会ポスター（裏面）](/media/public_lecture_poster_2.png)
 <!--元の記載
 <img src="../media/public_lecture_poster_1" style="width:1.84375in;height:2.6in"/>  
 <img src="../media/ESJ72_A4flyer_ura_final.jpg" style="width:1.84375in;height:2.6in"/>  -->
 
-[ポスター(PDF)をダウンロード](./media/public_lecture_poster.pdf)
+[ポスター(PDF)をダウンロード](/media/public_lecture_poster.pdf)
 <!--リンクこれで大丈夫でしょうか？-->
 
 ## 会場
