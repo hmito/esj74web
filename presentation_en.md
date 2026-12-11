@@ -13,29 +13,33 @@ We provide information regarding the presentations here.
 
 ## Oral Presentation
 
-- All oral presentations in the Regular Presentations category, including those in English Sessions, must use the presentation PCs provided at the venue. Presentations using personal laptops are not permitted.
-- **Presenters are expected to submit their presentation files (e.g., PowerPoint files) in advance at the presentation file submission desk at the venue.** Details of the submission hours and procedures will be provided around January.
-- Presenters who wish to do so may record their presentations before or after the conference and make the recordings available on the conference platform through [Self On-Demand Streaming](#Self-On-Demand-Streaming).
-- Oral presentations are organized into Regular Sessions and English Sessions. Presentations in English are also welcome in Regular Sessions. However, Regular Sessions are organized by research field; room assignments and time slots will not be adjusted based on presentation language.
-- To facilitate interaction with invited speakers from abroad, international students, and other participants who do not understand Japanese, we encourage presentations in English or the use of English alongside Japanese.
+- In the general oral sessions, all presenters **must use the computer provided in the session room**. Personal computers cannot be used for presentations.
+- All presenters must register their presentation files in advance at the File Reception Desk located within the venue.
+    - **How to submit**: Bring your presentation file (PowerPoint or PDF) on a USB flash drive or other storage device to the presentation file submission desk.
+    - **Location:** File Reception Desk, Entrance Hall (next to the Registration Desk), 1st Floor, Toyama International Conference Center. Open daily from 8:30 to 19:00.
+    - **Deadline:** Please register your file no later than 30 minutes before your presentation. Files may be registered from the first day of the conference, regardless of your presentation date.
+    - Note that **files cannot be replaced or modified after registeration**.
+- If you wish, you may record your talk before or after the meeting and share the recording on the meeting platform through [Self On-Demand Streaming](#self-on-demand-streaming).
+- Oral presentations take place in regular sessions and English-language sessions. You may also give your talk in English in a regular session. Regular sessions are organized by research field. Room assignments and presentation times are not adjusted based on the language of the talk.
+- To facilitate discussion with participants who do not speak Japanese, including international guests and students, we encourage you to give your talk in English or include some English alongside Japanese on your slides.
 - Please also refer to the [Guidelines on the Use of Generative AI](#Guidelines-on-the-Use-of-Generative-AI).
 
 ### Self On-Demand Streaming
 
-Presenters of oral presentations in the Regular Presentations category (including English oral presentations) may use “Self On-Demand Streaming” to record their own presentations and make the videos available for on-demand viewing on the conference platform.
+Presenters of oral presentations in the General Presentations category (including English oral presentations) may use “Self On-Demand Streaming” to record their own presentations and make the videos available for on-demand viewing on the conference platform.
 
-- All oral presentations in the Regular Presentations category are eligible. This service is not available for symposia, workshops, forums, or other organized sessions.
+- All oral presentations in the General Presentations category are eligible. This service is not available for symposia, workshops, forums, or other organized sessions.
     - The option to upload an “explanatory video,” previously available for poster presentations, has been extended to oral presentations.
 - Self On-Demand Streaming is **optional**. Presenters are not required to upload a video.
     - Online-only presentations are not permitted. **If you cancel your on-site presentation, you cannot use Self On-Demand Streaming either.**
-- You may upload only one video, with content and duration comparable to your on-site presentation.
+- You may upload only one video per presentation, with content and duration comparable to your on-site presentation.
     - Videos must be in MP4 format and no larger than 500 MB.
     - Please ensure that your video does not substantially exceed the allotted presentation time (15 minutes for oral presentations).
 - **You cannot record your presentation at the conference venue for streaming.** Please record your video yourself before or after the conference.
 - Videos will be uploaded and made available on the conference platform, “RakuRaku-Conference.”
-    - Video uploads are scheduled to begin on January 29, 2027. The final dates and times for uploading or replacing videos will be announced later.
-    - On-demand videos will be available for viewing until April 16, 2027. Viewing is limited to conference participants, and the videos are expected to be made available with the download function disabled.
-    - Presentations with videos are expected to be marked on the conference platform so that their availability is easy to identify.
+    - Video uploads are scheduled to begin on January 29, 2027. You may upload or replace your video through April 16, 2027, the last day of the viewing period.
+    - Only conference participants can view the videos. Downloads are disabled.
+    - Presentations with a video will be marked on the conference platform.
 - Presenters are responsible for any consequences arising from the content of their videos.
     - Making a video available online constitutes a public transmission under copyright law. Please take care to avoid copyright infringement and defamation.
     - If your video includes works created by others, check whether their use qualifies as lawful quotation or another exception. Where permission is required, obtain it from the copyright holder for use that includes online video distribution. Always identify the source when quoting.
