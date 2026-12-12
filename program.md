@@ -24,16 +24,13 @@ remarks:
 
 - 各講演の詳細については、<a href="https://esj.ne.jp/meeting/abst/74/oral_index.html" target = "_blank">大会講演要旨閲覧ページ</a>からご確認ください。
 
-[**口頭発表プログラム PDF\[縦長\]**](/media/JP_ESJ73_oral_20251215_yoko.pdf)
+[**口頭発表プログラム PDF[縦長]**](/media/JP_ESJ74_oral_20261212_tate.pdf)  
+[**口頭発表プログラム PDF[横長]**](/media/JP_ESJ74_oral_20261212_yoko.pdf)
 
-<!---
-[**口頭発表プログラム PDF[縦長]**](/media/JP_ESJ73_oral_20251215_tate.pdf)  
-[**口頭発表プログラム PDF[横長]**](/media/JP_ESJ73_oral_20251215_yoko.pdf)
---->
 
-![口頭発表プログラム 1](/media/JP_ESJ73_oral_20251215_yoko_1.png)
-![口頭発表プログラム 2](/media/JP_ESJ73_oral_20251215_yoko_2.png)
-![口頭発表プログラム 3](/media/JP_ESJ73_oral_20251215_yoko_3.png)
-![口頭発表プログラム 4](/media/JP_ESJ73_oral_20251215_yoko_4.png)
-![口頭発表プログラム 5](/media/JP_ESJ73_oral_20251215_yoko_5.png)
-![口頭発表プログラム 6](/media/JP_ESJ73_oral_20251215_yoko_6.png)
+![口頭発表プログラム 1](/media/JP_ESJ74_oral_20261212_yoko-1.png)
+![口頭発表プログラム 2](/media/JP_ESJ74_oral_20261212_yoko-2.png)
+![口頭発表プログラム 3](/media/JP_ESJ74_oral_20261212_yoko-3.png)
+![口頭発表プログラム 4](/media/JP_ESJ74_oral_20261212_yoko-4.png)
+![口頭発表プログラム 5](/media/JP_ESJ74_oral_20261212_yoko-5.png)
+![口頭発表プログラム 6](/media/JP_ESJ74_oral_20261212_yoko-6.png)
