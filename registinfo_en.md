@@ -9,7 +9,7 @@ remarks:
 
 # Registration Overview
 
-Applications for [Regular Presentations](/regist_oralposter_en), [Symposia](/regist_session_en#Symposium), and [Workshops](/regist_session_en#Workshop) have closed. We still accept applications for the participation in the conference.
+The call for presentations has now closed. We still accept applications for the participation in the conference.
 
 The deadline for abstract submission is Tue. 16th Feb. 2027 23:59 (JST). Please review the details and complete the process via the application site below.
 
@@ -35,7 +35,7 @@ Important deadlines are as follows.
 
 You can register for the meeting at the link below.
 
-**<a href="https://iap-jp.org/esj/conf/login_en.php" target="_blank">[Go to the Application site]</a>**
+<a href="https://esj74.raku-con.com" target="_blank">**[Go to the online conference platform "Rakuraku-Conference"]**</a>
 
 ||Early bird<br/>until 16th Feb. 13:00|Normal price<br/>after 19th Feb. 9:00|
 |---|---|---|
@@ -49,14 +49,14 @@ You can register for the meeting at the link below.
 - Please complete the registration and payment procedures as far as possible before the day of the meeting.
     - You will not be able to view or upload posters without paying the registration fee.
 - Non-members are welcome to attend the meeting as audience if they pay the registration fee.
-    - The registration fee is “free” for university undergraduates and below (including junior high and high school students) as audience, who can register on the conference platform after 6th Jan. 2027.
+    - The registration fee is “free” for university undergraduates and below (including junior high and high school students) as audience, who can register on the online conference plantform after 6th Jan. 2027.
 - Please also read [Other Notes](#Other-Notes) when registering.
 
 ## Application for Presentations and Sessions
 
 You can apply for Regular Presentations, Symposia, and Workshops at the Application site. Please read the description of each session (links in the table below) and [Other Notes](#Other-Notes) before applications.
 
-**<a href="https://iap-jp.org/esj/conf/login_en.php" target="_blank">[Go to Application site]</a>**
+**<a href="https://iap-jp.org/esj/conf/login_en.php" target="_blank">[Go to Abstract Submission]</a>**
 
 <table>
   <colgroup>

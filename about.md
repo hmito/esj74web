@@ -22,6 +22,10 @@ remarks:
 <a href="https://maps.app.goo.gl/Jc81jKeVBiZuh3oH9" target="_blank">富山県民会館</a> / <a href="https://www.bunka-toyama.jp/kenminkaikan/access-parking/index.html" target="_blank">**\[アクセス\]**</a>  
 (いずれも外部サイトへリンクします)
 
+**<a href="https://esj74.raku-con.com" target="_blank">【大会プラットフォーム（らくらくカンファレンス）】</a>**
+
+- 2026年11月20日までに参加登録をされた方には、**大会プラットフォームへのログイン情報をメールにてお送りしています**。日本生態学会大会ヘルプデスク (esj-desk@conf.bunken.co.jp) からのメールをご確認ください。
+
 ## 開催形式
 
 <!--セルフオンデマンド周りは大きく変わる可能性があるため、要確認-->
@@ -30,11 +34,11 @@ remarks:
 - 口頭発表や各種集会においては、[講演要旨の登録を伴う発表はオンサイトでの発表が必須](/registinfo#複数講演の制限)となります。オンラインのみでの発表は認められません。
     - 合理的配慮が必要な場合には個別に対応を検討しますので、お早めに[ご相談](/reasonable_accom)ください。
 - ポスター発表は、オンライン発表（必須）とオンサイト発表（希望者のみ）の2回の発表機会があります。
-    - オンライン発表は、大会プラットフォーム上にアップロードする形で実施します。コアタイムは設定しません。全てのポスターが公開される3月13日以降、大会終了まで随時閲覧・議論可能です（閲覧・コメント機能は4月16日まで利用可能）。
+    - オンライン発表は、大会プラットフォーム上にアップロードする形で実施します。コアタイムは設定しません。全てのポスターが公開される3月14日以降、大会終了まで随時閲覧・議論可能です（閲覧・コメント機能は4月16日まで利用可能）。
     - オンサイト発表にはコアタイムを設けます。
 - 大会プラットフォーム上では、オンデマンド配信を実施します。
     - 大会の主要な企画や各種集会：大会側で録画の上、後日大会プラットフォーム上で公開します。
-    - 口頭発表：自身で事前・後日録画した動画を大会プラットフォーム上で公開する[「セルフ・オンデマンド配信」](/presentation#セルフ・オンデマンド配信)が利用可能です。
+    - 口頭発表：自身で事前・後日録画した動画を大会プラットフォーム上で公開する[「セルフ・オンデマンド配信」](/presentation#セルフオンデマンド配信)が利用可能です。
     - ポスター発表：ポスターは全件オンラインで掲載されるほか、自身で録画した説明動画を大会プラットフォーム上で公開可能です。
 
 オンライン参加への対応状況は、以下の通りです。なお、本大会では**リアルタイムでの動画配信は実施しません**。
@@ -55,10 +59,11 @@ remarks:
 
 ## スケジュール
 
-詳細なタイムテーブルは、12月末から1月上旬頃に公開予定です。なお、スケジュールは確定ではありません。**編成の都合で今後変更される可能性**もあります。
+詳細なタイムテーブルは、 [**プログラム**](/program) をご覧ください。
 
 参加・発表申込みについては [**各種申込み情報**](/registinfo) をご覧ください。
 
+<style> td, th {text-align: center}</style>
 <table>
 <colgroup>
 <col style="width: 16%" />
@@ -83,12 +88,18 @@ remarks:
 <tr class="even">
 <td colspan=2>総会</td>
 <td></td>
-<td colspan=4 style="text-align:center">未定</td>
+<td></td>
+<td></td>
+<td>○</td>
+<td></td>
 </tr>
 <tr class="odd">
-<td colspan=2>授賞式・受賞講演</td>
+<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/prize_winners.html" target = "_blank">授賞式・受賞講演</a></td>
 <td></td>
-<td colspan=4 style="text-align:center">未定</td>
+<td></td>
+<td></td>
+<td>○</td>
+<td></td>
 </tr>
 <!--
 <tr class="even">
@@ -101,15 +112,31 @@ remarks:
 <td></td>
 </tr>-->
 <tr class="even">
-<td colspan=2><a href="/sessions#ER-シンポジウム">ERシンポジウム</a>、<a href="/sessions#公募セッション">公募セッション</a>、シンポジウム</td>
+<td colspan=2><a href="/sessions#ER-シンポジウム">ERシンポジウム</a></td>
 <td></td>
-<td>○</td>
-<td>○</td>
-<td>○</td>
+<td></td>
+<td></td>
+<td></td>
 <td>○</td>
 </tr>
 <tr class="odd">
-<td colspan=2>自由集会</td>
+<td colspan=2><a href="/sessions#公募セッション">公募セッション</a></td>
+<td></td>
+<td></td>
+<td>○</td>
+<td>○</td>
+<td></td>
+</tr>
+<tr class="even">
+<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/sympo_index.html" target = "_blank">シンポジウム</a></td>
+<td></td>
+<td>○</td>
+<td>○</td>
+<td></td>
+<td>○</td>
+</tr>
+<tr class="odd">
+<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/jiyu_index.html" target = "_blank">自由集会</a></td>
 <td></td>
 <td>○</td>
 <td>○</td>
@@ -117,15 +144,15 @@ remarks:
 <td>○</td>
 </tr>
 <tr class="even">
-<td colspan=2>フォーラム</td>
+<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/forum_index.html" target = "_blank">フォーラム</a></td>
 <td></td>
-<td>○</td>
+<td></td>
 <td>○</td>
 <td>○</td>
 <td>○</td>
 </tr>
 <tr class="odd">
-<td colspan=2>口頭発表･英語口頭発表</td>
+<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/oral_index.html" target = "_blank">口頭発表･英語口頭発表</a></td>
 <td></td>
 <td>○</td>
 <td>○</td>
@@ -133,9 +160,9 @@ remarks:
 <td>○</td>
 </tr>
 <tr class="even">
-<td rowspan=2>ポスター発表</td>
+<td rowspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/poster_index.html" target = "_blank">ポスター発表</a></td>
 <td>オンライン</td>
-<td colspan=5>3月13日～（閲覧・コメント機能は4月16日まで利用可能）</td>
+<td colspan=5>3月14日～（閲覧・コメント機能は4月16日まで利用可能）</td>
 </tr>
 <tr class="even">
 <td>オンサイト</td>
@@ -146,9 +173,9 @@ remarks:
 <td>○</td>
 </tr>
 <tr class="odd">
-<td rowspan=2>ジュニアポスター</td>
+<td rowspan=2><a href = "/juniorposter">ジュニアポスター</a></td>
 <td>オンライン</td>
-<td colspan=5>3月13日～（閲覧・コメント機能は4月16日まで利用可能）</td>
+<td colspan=5>3月14日～（閲覧・コメント機能は4月16日まで利用可能）</td>
 </tr>
 <tr class="odd">
 <td>オンサイト</td>
@@ -167,7 +194,15 @@ remarks:
 <td>○</td>
 </tr>
 <tr class="odd">
-<td colspan=2>公開講演会</td>
+<td colspan=2><a href = "/moai">メンタリング＆meetup(モアイ)</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td>○</td>
+<td></td>
+</tr>
+<tr class="even">
+<td colspan=2><a href = "/public_lecture">公開講演会</a></td>
 <td></td>
 <td></td>
 <td></td>
@@ -199,17 +234,24 @@ remarks:
 - 詳細は後日掲載します。
 -->
 
-## 会場のWi-Fi環境
+## 受付・会場設備
 
-3会場では、無料の公共無線LAN（<a href="https://www.toyamashi-kankoukyoukai.jp/wi-fi/" target="_blank">TOYAMA Free Wi-Fi</a>）が提供されていますが、多数の参加者が同時に接続すると通信が不安定となる場合があります。ネットワーク環境が必要な方は、各自でモバイル回線等の代替手段をご準備ください。
-
-<!--ネットワークが会場側提供されている場合，以下の注意書きがあるとよいかも　ESJ74では，もともと公共Wifiの通信が劣悪で使用非推奨の胸を記述しているため、さらなる注意書きは不要と判断して除外
-※ 本情報は、施設の設備について案内するものであり、当日の接続環境について保証するものではありません。大会側ではWi-Fi環境に関するいかなる要望に対してもお答えいたしかねます。
--->
+受付、クローク、Wi-Fi等については、[参加にあたって](/attendance)をご覧ください。
 
 ## 育児支援
 
 会場内には[託児室](/childcare#託児室)を設置します。また、託児利用に関わらず全ての家族連れ参加者が利用できる[ファミリー休憩室](/childcare#ファミリー休憩室)を設置する予定です。詳しくは[育児支援](/childcare)のページをご確認ください。
+
+## 災害時の避難場所
+
+**地震・大規模な火事の緊急避難場所**：　富山城址公園  
+**洪水の緊急避難場所**：　各会場の3階以上
+
+災害時の避難場所等の情報については、以下の情報もご活用ください。
+
+<a href="https://d2800000147bueaq.my.salesforce-sites.com/bousai2/" target="_blank">富山防災WEB</a>  
+<a href="https://tca-toyama.jp/file_upload/100124/_main/100124_02.pdf" target="_blank">富山市防災（避難場所）マップ</a>  
+(いずれも外部サイトにリンクします)
 
 ## 大会における多様性の推進
 
@@ -246,7 +288,7 @@ remarks:
 |シンポジウム部会|今藤夏子、古川拓哉、槻木玲美、石塚真太郎、栗和田隆、楊偉、福家悠介、高屋 浩介、野本繭子、大久保祐作、亀山慶晃、武田和也|
 |ポスター部会|池上真木彦、増本翔太、清野達之、小林慶子、山口諒、青柳亮太、石原凌、西澤啓太、湯本原樹、北沢宗大、工藤達実、遠藤優、上野尚久、篠原忠、鈴木智也、松村健太郎、長谷川成明|
 |ジュニアポスター部会|大竹裕里恵、川津一隆、鶴井香織、矢追雄一、樋口裕美子、井上智美、辻冴月、佐藤安弘、榎本孝晃|
-|発表編成部会|大崎晴菜、清水則雄、大庭ゆりか、設樂拓人、木下豪太、駒田夏生、瀬戸繭美、辻井悠希、境優|
+|発表編成部会|大崎晴菜、清水則雄、大庭ゆりか、設樂拓人、木下豪太、駒田夏生、瀬戸繭美、辻井悠希、境優、勝原光希、篠原直登|
 
 -------------------------------------------------------------------------------
 
