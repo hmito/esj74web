@@ -9,7 +9,7 @@ multi_language: true
 ## Important Notices
 
 - **[The conference program](/program_en) is now available.**
-    - Note that we are unable to respond to individual request for presentation dates. Thank you for your understanding.
+    - Note that we are unable to respond to changes to presentation information (titles, author names, affiliations, etc.) or individual request for presentation dates. Thank you for your understanding.
 - **Applications for presentations and sessions are now closed.**
     - After the deadline, we cannot accept presentation applications or modifications to submitted applications.
 - **Registration for conference participation is now open. Please register via [Conference Participation Application](/registinfo_en#Registration-for-Participation).**
