@@ -32,3 +32,7 @@ remarks:
 ![Oral presentation programs 3](/media/oral_ESJ74_20261216_tate_en_3.png)
 ![Oral presentation programs 4](/media/oral_ESJ74_20261216_tate_en_4.png)
 ![Oral presentation programs 5](/media/oral_ESJ74_20261216_tate_en_5.png)
+
+## Poster Sessions
+
+- Please check the presentation date of each poster on the [Conference Abstracts Viewing page](https://esj.ne.jp/meeting/abst/74/poster_index.html).

@@ -33,3 +33,6 @@ remarks:
 ![口頭発表プログラム 4](/media/oral_ESJ74_20261216_tate_4.png)
 ![口頭発表プログラム 5](/media/oral_ESJ74_20261216_tate_5.png)
 
+## ポスター発表
+
+- 各ポスターの発表日は、<a href="https://esj.ne.jp/meeting/abst/74/poster_index.html" target = "_blank">大会講演要旨閲覧ページ</a>からご確認ください。

@@ -8,6 +8,8 @@ multi_language: true
 
 ## Important Notices
 
+- **[The conference program](/program_en) is now available.**
+    - Note that we are unable to respond to individual request for presentation dates. Thank you for your understanding.
 - **Applications for presentations and sessions are now closed.**
     - After the deadline, we cannot accept presentation applications or modifications to submitted applications.
 - **Registration for conference participation is now open. Please register via [Conference Participation Application](/registinfo_en#Registration-for-Participation).**
@@ -36,6 +38,7 @@ This meeting will be held in a [hybrid format](/about_en#Meeting-Format) using a
 
 ## Update history
 
+- 2026.12.21: The conference program have been posted.
 - 2026.11.03: The call for general presentations, symposia, workshop and junior posters has closed.
 - 2026.09.30: Information on general presentations, symposia, workshop and junior posters has been posted.
 - 2026.09.30: Basic meeting information, access to the venue, and childcare support have been posted.
