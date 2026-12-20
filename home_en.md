@@ -19,9 +19,8 @@ multi_language: true
 
 ### Upcoming Schedule
 
-- The **program** and **information for presenters** are scheduled to be published in early January.
-    - Note that we are unable to respond to individual inquiries regarding presentation dates or requests for specific dates. Thank you for your understanding.
 - **Abstract registration will close at Tue. 16th Feb. 2027 23:59 (JST).**
+- **The online conference platform "Rakuraku Conference" is scheduled to open on 6th Jan. 2027, and poster uploads are scheduled to begin on 29th Jan. 2027.**
 
 ## Meeting information
 
