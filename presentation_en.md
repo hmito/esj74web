@@ -13,10 +13,10 @@ We provide information regarding the presentations here.
 
 - In the general oral sessions, all presenters **must use the computer provided in the session room**. Personal computers cannot be used for presentations.
 - All presenters must register their presentation files in advance at the File Reception Desk located within the venue.
-    - **How to submit**: Bring your presentation file (PowerPoint or PDF) on a USB flash drive or other storage device to the presentation file submission desk.
+    - **How to submit**: Bring your presentation file (PowerPoint or PDF) on a USB flash drive to the presentation file submission desk.
     - **Location:** File Reception Desk, Entrance Hall (next to the Registration Desk), 1st Floor, Toyama International Conference Center. Open daily from 8:30 to 19:00.
     - **Deadline:** Please register your file no later than 30 minutes before your presentation. Files may be registered from the first day of the conference, regardless of your presentation date.
-    - Note that **files cannot be replaced or modified after registeration**.
+    - Note that **files cannot be replaced or modified after registration**.
 - If you wish, you may record your talk before or after the meeting and share the recording on the meeting platform through [Self On-Demand Streaming](#Self-On-Demand-Streaming).
 - Oral presentations take place in regular sessions and English-language sessions. You may also give your talk in English in a regular session. Regular sessions are organized by research field. Room assignments and presentation times are not adjusted based on the language of the talk.
 - To facilitate discussion with participants who do not speak Japanese, including international guests and students, we encourage you to give your talk in English or include some English alongside Japanese on your slides.
@@ -84,7 +84,7 @@ For information regarding Junior Posters, please refer to the [Junior Poster pag
 
 - Online posters will be available for viewing as soon as they are uploaded. All posters will be available for viewing at **00:00 on March 13 (Sat.)**.
     - **All poster presenters must upload their posters by 23:59 on 12th Mar. (Fri.).** Posters not uploaded by this deadline may be excluded from the Poster Award evaluation.
-    - Poster upload will be available at any time on the online conference platform “Rakuraku Conference” starting 29th Jan. 2026.
+    - Poster upload will be available at any time on the online conference platform “Rakuraku Conference” starting 29th Jan. 2027.
     - **Poster files may be replaced or updated after uploading. However, the version evaluated for the Poster Award will be the one viewed by each judge at the time of evaluation.** Please note that judges may evaluate different versions if a poster is updated during the evaluation period.
 - **The Poster Award evaluation will be conducted online from March 13 (Sat.) to March 16 (Tue.).** The main evaluation days are March 15 (Mon.) and 16 (Tue.), while March 13 (Sat.) and 14 (Sun.) are reserved as optional evaluation days.
     - **Only the main poster (the first page of the PDF) will be evaluated for the Poster Award.** Graphical abstracts, supplementary materials, explanation videos, and Q&A sessions are not included in the evaluation.
@@ -126,7 +126,7 @@ For important notes related to session proposals, please refer to [How to organi
 ## Guidelines on the Use of Generative AI
 
 - If generative AI tools (e.g., large language models such as ChatGPT) are used in the preparation of posters, presentations or in data analysis, **presenters must clearly state the scope of their use** (e.g., illustration generation, assistance with data processing).
-    - Minor uses that do not substantially affect the content of the poster — such as stylistic refinement, proofreading, or checking for typographical errors — do not require disclosure.If generative AI is used only for such minor purposes, disclosure may be omitted.
+    - Minor uses that do not substantially affect the content of the poster — such as stylistic refinement, proofreading, or checking for typographical errors — do not require disclosure. If generative AI is used only for such minor purposes, disclosure may be omitted.
 - The authors bear full responsibility for the final content of the presentation, including any parts generated or assisted by AI.
     - Generative AI may not be listed as an author.
 
