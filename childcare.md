@@ -58,6 +58,10 @@ ESJ74では、会場内に[託児室](#託児室)を設置します。また、�
 - 富山国際会議場、富山県民会館の両方に、男性、女性どちらも使える多目的トイレがあり、おむつ替えができます。
 - 富山市民プラザでは、おむつ替えシートが1階南側エレベーター横、および2階ポスター会場最寄りのトイレ前に設置されています。
 
-### 育児支援関連の会場地図
-
+## 育児支援関連の会場地図
 [**Download childcare_map.pdf**](/media/childcare_map.pdf)
+
+<a href ="/media/childcare_map.pdf"> ![](/media/childcare_map_1.png)</a>
+<a href ="/media/childcare_map.pdf"> ![](/media/childcare_map_2.png)</a>
+<a href ="/media/childcare_map.pdf"> ![](/media/childcare_map_3.png)</a>
+<a href ="/media/childcare_map.pdf"> ![](/media/childcare_map_4.png)</a>

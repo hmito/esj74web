@@ -47,7 +47,7 @@ The room will be open during the same hours as the childcare service.
 
 ## Facilities
 
-### Nursing rooms
+### Nursing Rooms
 
 - In the Toyama International Conference Center, one room will open as a nursing room. Hot water is not provided.
 - At Toyama Shimin Plaza, a nursing room is available near the poster venue on the 2nd floor. Hot water is not provided.
@@ -58,6 +58,11 @@ The room will be open during the same hours as the childcare service.
 - Both Toyama International Conference Center and Toyama Prefectural Civic Center have multipurpose restrooms available for both men and women, equipped with diaper-changing facilities.
 - At Toyama Shimin Plaza, diaper-changing stations are located next to the elevator on the south side of the 1st floor and in front of the restroom nearest to the 2nd-floor poster venue.
 
-### Map of Venues Offering Childcare Support
+## Map of Venues Offering Childcare Support
 
 [**Download childcare_map.pdf**](/media/childcare_map.pdf)
+
+<a href ="/media/childcare_map.pdf"> ![](/media/childcare_map_1.png)</a>
+<a href ="/media/childcare_map.pdf"> ![](/media/childcare_map_2.png)</a>
+<a href ="/media/childcare_map.pdf"> ![](/media/childcare_map_3.png)</a>
+<a href ="/media/childcare_map.pdf"> ![](/media/childcare_map_4.png)</a>
