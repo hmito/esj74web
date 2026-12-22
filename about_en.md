@@ -51,7 +51,7 @@ The availability of online participation is as follows. Please note that **real-
 |General Meeting|○|
 |Symposia, ER Symposia, Open Sessions|○\*|
 |Workshops, Forums|○\*|
-|Oral Presentations, English Oral Presentations|△\*|
+|Oral Presentations|△\*|
 |Junior Ecology Course, Public Lecture|○|
 
 ○: On-Demand Streaming recorded by the organizers  
