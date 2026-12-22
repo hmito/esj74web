@@ -19,6 +19,7 @@ remarks: 色指定あり
 
 ### Upcoming Schedule
 
+- **The online conference platform "Rakuraku Conference" is scheduled to open on 6th Jan. 2027, and poster uploads are scheduled to begin on 29th Jan. 2027.**
 - **Registration will be unavailable from 16th Feb. 2027, 13:00 JST to 19th Feb. 2027, 9:00 JST due to system maintenance.**
 - **The method for pre-registering presentation files varies depending on the presentation type.**
     - For **poster presentations**, all presenters are required to **[upload their online posters](/presentation_en#Poster-Presentation) by 12th Mar**.
@@ -41,6 +42,7 @@ Conference events, symposia, and workshops will be recorded by professional staf
 
 ## Update history
 
+- 2026.12.21: The conference program have been posted.
 - 2026.11.03: The call for general presentations, symposia, workshop and junior posters has closed.
 - 2026.09.30: Information on general presentations, symposia, workshop and junior posters has been posted.
 - 2026.09.30: Basic meeting information, access to the venue, and childcare support have been posted.
