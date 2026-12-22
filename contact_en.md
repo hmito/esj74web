@@ -14,7 +14,7 @@ Before contacting us, please also review our [**Frequently Asked Questions**](/f
 
 - Requests for **revised presentation sessions/dates/times** cannot be accommodated.
 - Requests for **changes to presentation information** (titles, author names, affiliations, etc.) will not be accepted under any circumstances. Corrections via errata are also not published.
-- For matters related to **certificates of participation, receipts, or invoice payments**, please refer to [this page](/registinfo_en/#Participation-CertificatesReceipts).
+- For matters related to **certificates of participation, receipts, or invoice payments**, please refer to [this page](/registinfo_en#Participation-CertificatesReceipts).
 - If you require reasonable accommodation due to health conditions or other circumstances, please consult from [this page](/reasonable_accom_en).
 
 ## Send a question or request

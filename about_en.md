@@ -57,10 +57,11 @@ The availability of online participation is as follows. Please note that **real-
 
 ## Schedule
 
-The detailed timetable will be released around early January. Please note that the schedule is not final and may be subject to change in the future due to organizational reasons.
+Please see [**program**](/program_en) for the detailed schedule.
 
 For information on registration and presentation submissions, please see [**Registration Overview**](/registinfo_en).
 
+<style> td, th {text-align: center}</style>
 <table>
 <colgroup>
 <col style="width: 16%" />
@@ -84,11 +85,19 @@ For information on registration and presentation submissions, please see [**Regi
 <tbody>
 <tr class="even">
 <td colspan=2>General Meeting</td>
-<td colspan=6 style="text-align:center">TBD</td>
+<td></td>
+<td></td>
+<td></td>
+<td>○</td>
+<td></td>
 </tr>
 <tr class="odd">
 <td colspan=2>Award Ceremony & Lectures</td>
-<td colspan=6 style="text-align:center">TBD</td>
+<td></td>
+<td></td>
+<td></td>
+<td>○</td>
+<td></td>
 </tr>
 <!--
 <tr class="even">
@@ -101,15 +110,31 @@ For information on registration and presentation submissions, please see [**Regi
 <td></td>
 </tr>-->
 <tr class="even">
-<td colspan=2><a href="/sessions_en#ER-Symposia">ER Symposia</a>, <a href="/sessions_en#Open-Session">Open Sessions</a>, <a href="/regist_session_en">Symposia</a></td>
+<td colspan=2><a href="/sessions_en#ER-Symposia">ER Symposia</a></td>
 <td></td>
-<td>○</td>
-<td>○</td>
-<td>○</td>
+<td></td>
+<td></td>
+<td></td>
 <td>○</td>
 </tr>
 <tr class="odd">
-<td colspan=2>Workshops</td>
+<td colspan=2><a href="/sessions_en#Open-Session">Open Sessions</a></td>
+<td></td>
+<td></td>
+<td>○</td>
+<td>○</td>
+<td></td>
+</tr>
+<tr class="even">
+<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/sympo_index.html" target = "_blank">Symposia</a></td>
+<td></td>
+<td>○</td>
+<td>○</td>
+<td></td>
+<td>○</td>
+</tr>
+<tr class="odd">
+<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/jiyu_index.html" target = "_blank">Workshops</a></td>
 <td></td>
 <td>○</td>
 <td>○</td>
@@ -117,15 +142,15 @@ For information on registration and presentation submissions, please see [**Regi
 <td>○</td>
 </tr>
 <tr class="even">
-<td colspan=2>Forums</td>
+<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/forum_index.html" target = "_blank">Forums</a></td>
 <td></td>
-<td>○</td>
+<td></td>
 <td>○</td>
 <td>○</td>
 <td>○</td>
 </tr>
 <tr class="odd">
-<td colspan=2>Oral sessions</td>
+<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/oral_index.html" target = "_blank">Oral sessions</a></td>
 <td></td>
 <td>○</td>
 <td>○</td>
@@ -133,9 +158,9 @@ For information on registration and presentation submissions, please see [**Regi
 <td>○</td>
 </tr>
 <tr class="even">
-<td rowspan=2>Poster sessions</td>
+<td rowspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/poster_index.html" target = "_blank">Poster sessions</a></td>
 <td>Online</td>
-<td colspan=5> From 13th Mar. onward (viewing and commenting available until 16th Apr.)</td>
+<td colspan=5> From 14th Mar. onward (viewing and commenting available until 16th Apr.)</td>
 </tr>
 <tr class="even">
 <td>Onsite</td>
@@ -146,9 +171,9 @@ For information on registration and presentation submissions, please see [**Regi
 <td>○</td>
 </tr>
 <tr class="odd">
-<td rowspan=2>Junior Poster</td>
+<td rowspan=2><a href = "/juniorposter">Junior Poster</a></td>
 <td>Online</td>
-<td colspan=5>From 13th Mar. onward (viewing and commenting available until 16th Apr.)</td>
+<td colspan=5>From 14th Mar. onward (viewing and commenting available until 16th Apr.)</td>
 </tr>
 <tr class="odd">
 <td>Onsite</td>
@@ -167,6 +192,14 @@ For information on registration and presentation submissions, please see [**Regi
 <td>○</td>
 </tr>
 <tr class="odd">
+<td colspan=2>Mentoring & meetup (Moai)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>○</td>
+<td></td>
+</tr>
+<tr class="even">
 <td colspan=2>Public Lecture</td>
 <td></td>
 <td></td>
