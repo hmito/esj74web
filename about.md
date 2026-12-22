@@ -153,7 +153,7 @@ remarks:
 <td>○</td>
 </tr>
 <tr class="odd">
-<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/oral_index.html" target = "_blank">口頭発表･英語口頭発表</a></td>
+<td colspan=2><a href = "https://www.esj.ne.jp/meeting/abst/74/oral_index.html" target = "_blank">口頭発表</a></td>
 <td></td>
 <td>○</td>
 <td>○</td>
