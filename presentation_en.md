@@ -3,8 +3,6 @@ url: https://esj-meeting.net/presentation_en/
 menu: About > Guidelines for Presentations
 toc: false
 multi_language: true
-remarks:
-    スピーカーレディルームへのアクセス画像あり。クリック時画像に繋がるようにリンク設定。画像の表示サイズは中、中央配置に設定。
 ---
 
 # Guidelines for Presentations
@@ -19,7 +17,7 @@ We provide information regarding the presentations here.
     - **Location:** File Reception Desk, Entrance Hall (next to the Registration Desk), 1st Floor, Toyama International Conference Center. Open daily from 8:30 to 19:00.
     - **Deadline:** Please register your file no later than 30 minutes before your presentation. Files may be registered from the first day of the conference, regardless of your presentation date.
     - Note that **files cannot be replaced or modified after registeration**.
-- If you wish, you may record your talk before or after the meeting and share the recording on the meeting platform through [Self On-Demand Streaming](#self-on-demand-streaming).
+- If you wish, you may record your talk before or after the meeting and share the recording on the meeting platform through [Self On-Demand Streaming](#Self-On-Demand-Streaming).
 - Oral presentations take place in regular sessions and English-language sessions. You may also give your talk in English in a regular session. Regular sessions are organized by research field. Room assignments and presentation times are not adjusted based on the language of the talk.
 - To facilitate discussion with participants who do not speak Japanese, including international guests and students, we encourage you to give your talk in English or include some English alongside Japanese on your slides.
 - Please also refer to the [Guidelines on the Use of Generative AI](#Guidelines-on-the-Use-of-Generative-AI).
@@ -116,7 +114,7 @@ For important notes related to session proposals, please refer to [How to organi
 - Organizers of symposia, workshops, and forums can freely adjust the presentation schedule within the allotted time.
 - For symposia, workshops, and forums, presentation PCs will not be prepared at the venue. **Presenters or organizers are required to bring their own PCs for presentations**.
 - HDMI is used for connecting to the projector. If you do not have an HDMI conversion adapter, please prepare one in advance.
-- Wired LAN network connections are available at all venues when required for sessions. [Wireless LAN](/about_en#Wi-Fi-connectivity) is also available for sessions assigned to the International Conference Hall. Please note, however, that we cannot accommodate requests for venue assignments or changes.
+- Wired LAN network connections are available at all venues when required for sessions. [Wireless LAN](/attendance_en#Wi-Fi-connectivity) is also available for sessions assigned to the International Conference Hall. Please note, however, that we cannot accommodate requests for venue assignments or changes.
 - If requested by the organizer, the presentation will be recorded by a contractor.
     - To avoid problems during recording, all recording tasks will be handled by the contractor. Organizers cannot perform the recording. The [Self On-Demand Streaming](#Self-On-Demand-Streaming) prepared for oral presentations is not available.
     - The recording will be done using a camera operated by the contractor.
@@ -124,3 +122,14 @@ For important notes related to session proposals, please refer to [How to organi
     - The audio recording will capture only speech spoken through the microphone. Any questions or discussion not spoken through the microphone will not be recorded.
 - Each session room will be equipped with one microphone for the presenter, one for the session chair, and at least one for the room assistant.
 - For symposia and forums, one assistant will be assigned to each room. Please instruct them as needed regarding timekeeping, lighting control, microphone operation, and other tasks. No assistants will be assigned to workshops. Organizers are therefore requested to share responsibilities for lighting control, microphone operation, and other tasks as appropriate.
+
+## Guidelines on the Use of Generative AI
+
+- If generative AI tools (e.g., large language models such as ChatGPT) are used in the preparation of posters, presentations or in data analysis, **presenters must clearly state the scope of their use** (e.g., illustration generation, assistance with data processing).
+    - Minor uses that do not substantially affect the content of the poster — such as stylistic refinement, proofreading, or checking for typographical errors — do not require disclosure.If generative AI is used only for such minor purposes, disclosure may be omitted.
+- The authors bear full responsibility for the final content of the presentation, including any parts generated or assisted by AI.
+    - Generative AI may not be listed as an author.
+
+Example of the statement:
+
+    Generative AI provided by Company A (model name) was used for illustration generation and assistance with data analysis in the preparation of this poster.

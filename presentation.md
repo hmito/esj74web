@@ -3,8 +3,6 @@ url: https://esj-meeting.net/presentation/
 menu: 大会案内 > 発表にあたって
 toc: false
 multi_language: true
-remarks:
-    スピーカーレディルームへのアクセス画像あり。クリック時画像に繋がるようにリンク設定。画像の表示サイズは中、中央配置に設定。
 ---
 
 # 発表にあたって
