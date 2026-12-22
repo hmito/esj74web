@@ -82,7 +82,7 @@ For information regarding Junior Posters, please refer to the [Junior Poster pag
 
 ### Online Poster Presentation
 
-- Online posters are scheduled to become available for viewing **from 00:00 on 13th Mar. (Sat.)**.
+- Online posters will be available for viewing as soon as they are uploaded. All posters will be available for viewing at **00:00 on March 13 (Sat.)**.
     - **All poster presenters must upload their posters by 23:59 on 12th Mar. (Fri.).** Posters not uploaded by this deadline may be excluded from the Poster Award evaluation.
     - Poster upload will be available at any time on the online conference platform “Rakuraku Conference” starting 29th Jan. 2026.
     - **Poster files may be replaced or updated after uploading. However, the version evaluated for the Poster Award will be the one viewed by each judge at the time of evaluation.** Please note that judges may evaluate different versions if a poster is updated during the evaluation period.
