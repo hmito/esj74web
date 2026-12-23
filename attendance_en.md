@@ -12,8 +12,6 @@ This page summarizes information and points to note when participating.
 
 ## Name Badges
 
-![](/media/name_badge_en.png)
-
 - All participants need to wear their name badges at all times while at the venue.
 - Please **download and print your name badge from the online conference platform Rakuraku-Conference** in advance. You can download from "Issue Certificates" page on Rakuraku-Conference.
 - **Participants who have brought their name badges do not need to check in at the registration desk**.
@@ -22,6 +20,8 @@ This page summarizes information and points to note when participating.
 - **If you forget your name badge, please visit the registration desk.**
     - Show your name badge or participation certificate on your smartphone or computer screen (available under "Issuance of Certificates" on RakuRaku Conference). We will provide you with a designated badge insert. Please write your name on it and wear it.
 - On-site registration is available. After completing the registration process from Rakuraku-Conference, please present your name badge or participation certificate on your device at the registration desk. You will receive a designated paper insert, on which you must write your name, place it inside a badge holder, and wear it during the conference.
+
+![](/media/name_badge_en.png)
 
 ## Cloakroom
 
