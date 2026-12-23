@@ -9,21 +9,22 @@ remarks: 色指定あり
 
 ## Important Notices
 
-- **Presentation materials including poster file can be uploaded to <a href="https://esj74.raku-con.com" target="_blank">the online conference plantform "Rakuraku Conference"</a> from 29th Jan. JST.**
-- **Abstract submission deadline: Tue. 16th Feb. 2027 23:59 (JST). <span style="color:red;">Abstract registration is not handled through the Raku-Raku Conference but through Registration Site.</span> Please register via the <a href = "https://iap-jp.org/esj/conf/login_en.php" target = "_blank">\[Registration Site\]</a>. Please note that we will be unable to respond to any inquiries about abstracts after the deadline.**
-- **Early-bird registration is available until Tue. 16th Feb. 2027, 13:00 JST.**
-    - If you have already registered for attendance, you can make payment via the <a href="https://esj74.raku-con.com" target="_blank">online conference plantform (Raku-Raku Conference)</a>.
-    - If you have not registered, please check [Registration Information](/registinfo_en#Registration-for-Participation) before applying.
-- **[Presentation Guidelines](/presentation_en) includes important information for preparing your presentation.**
+- **[The conference program](/program_en) is now available.**
+    - Note that we are unable to respond to changes to presentation information (titles, author names, affiliations, etc.) or individual request for presentation dates. Thank you for your understanding.
 - **[Attendance Information](/attendance_en) includes notes for participants and venue details.**
-
-### Upcoming Schedule
-
-- **Registration will be unavailable from 16th Feb. 2027, 13:00 JST to 19th Feb. 2027, 9:00 JST due to system maintenance.**
+- **[Presentation Guidelines](/presentation_en) includes important information for preparing your presentation.**
 - **The method for pre-registering presentation files varies depending on the presentation type.**
     - For **poster presentations**, all presenters are required to **[upload their online posters](/presentation_en#Poster-Presentation) by 12th Mar**.
     - For **oral presentations**, no pre-conference upload is necessary; however, presenters must [register their presentation files](/presentation_en#Oral-Presentation) in advance at the file registration desk located next to the reception area on the first floor of the International Conference Center. **Please bring your files on a USB flash drive.**
     - For presentations in **symposia, workshops or forums**, please contact the respective session organizers regarding [file handling](/presentation_en#Symposia-Workshops-Forums)  (whether organizers collect them in advance or speakers are required to bring their own PCs).
+
+### Upcoming Schedule
+
+- **Presentation materials including poster file can be uploaded to <a href="https://esj74.raku-con.com" target="_blank">the online conference plantform "Rakuraku Conference"</a> from 29th Jan. JST.**
+- **Early-bird registration is available until Tue. 16th Feb. 2027, 13:00 JST.**
+    - Registration will be unavailable from 16th Feb. 2027, 13:00 JST to 19th Feb. 2027, 9:00 JST due to system maintenance.
+- **Abstract submission deadline: Tue. 16th Feb. 2027 23:59 (JST).**
+    - <span style="color:red;">Abstract registration is not handled through the Raku-Raku Conference but through Registration Site.</span> Please register via the <a href = "https://iap-jp.org/esj/conf/login_en.php" target = "_blank">\[Registration Site\]</a>. Please note that we will be unable to respond to any inquiries about abstracts after the deadline.
 
 ## Meeting information
 
