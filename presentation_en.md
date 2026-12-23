@@ -114,7 +114,7 @@ For important notes related to session proposals, please refer to [How to organi
 - Organizers of symposia, workshops, and forums can freely adjust the presentation schedule within the allotted time.
 - For symposia, workshops, and forums, presentation PCs will not be prepared at the venue. **Presenters or organizers are required to bring their own PCs for presentations**.
 - HDMI is used for connecting to the projector. If you do not have an HDMI conversion adapter, please prepare one in advance.
-- Wired LAN network connections are available at all venues when required for sessions. [Wireless LAN](/attendance_en#Wi-Fi-connectivity) is also available for sessions assigned to the International Conference Hall. Please note, however, that we cannot accommodate requests for venue assignments or changes.
+- **Wired LAN connections are available at all venues** for meetings and gatherings as needed. Wireless LAN (password required) is also available for meetings assigned to the International Conference Center. If you wish to use wireless LAN, please contact us in advance. Please note, however, that we cannot accommodate requests for specific venues or changes to venue assignments.
 - If requested by the organizer, the presentation will be recorded by a contractor.
     - To avoid problems during recording, all recording tasks will be handled by the contractor. Organizers cannot perform the recording. The [Self On-Demand Streaming](#Self-On-Demand-Streaming) prepared for oral presentations is not available.
     - The recording will be done using a camera operated by the contractor.
