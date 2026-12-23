@@ -22,7 +22,7 @@ remarks: 色指定あり
 - **Registration will be unavailable from 16th Feb. 2027, 13:00 JST to 19th Feb. 2027, 9:00 JST due to system maintenance.**
 - **The method for pre-registering presentation files varies depending on the presentation type.**
     - For **poster presentations**, all presenters are required to **[upload their online posters](/presentation_en#Poster-Presentation) by 12th Mar**.
-    - For **oral presentations**, no pre-conference upload is necessary; however, presenters must [register their presentation files](/presentation_en#Oral-Presentation) in advance at the file registration desk located next to the reception area on the first floor of the International Conference Center. **Please bring your files on a USB flash drive or CD-R.**
+    - For **oral presentations**, no pre-conference upload is necessary; however, presenters must [register their presentation files](/presentation_en#Oral-Presentation) in advance at the file registration desk located next to the reception area on the first floor of the International Conference Center. **Please bring your files on a USB flash drive.**
     - For presentations in **symposia, workshops or forums**, please contact the respective session organizers regarding [file handling](/presentation_en#Symposia-Workshops-Forums)  (whether organizers collect them in advance or speakers are required to bring their own PCs).
 
 ## Meeting information
