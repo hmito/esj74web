@@ -18,7 +18,11 @@ The meeting will be held at three venues.
 
 [![Toyama International Conference Venue](/media/富山国際会議場.png)](/media/会場案内図_統合.pdf)
 
+<br>
+
 [![Toyama Kenmin Kaikan Venue](/media/富山県民会館.png)](/media/会場案内図_統合.pdf)
+
+<br>
 
 [![Toyama Shimin Plaza Venue](/media/富山市民プラザ.png)](/media/会場案内図_統合.pdf)
 
