@@ -19,7 +19,7 @@ These will be open during the hours when the conference sessions are held
 
 ### Fees
 
-- It will be 1,000 yen per hour. It will be formally decided at the December meeting of the Board of Directors of the Ecological Society.
+- It will be 1,000 yen per hour.
 
 ### Registration
 
@@ -38,7 +38,6 @@ A family lounge will be set up for participants with their infant(s) and school 
 The following items are available in the room:
 
 - Picture books
-- Microwave oven (500 W / 700 W)
 
 ### Operation dates
 
