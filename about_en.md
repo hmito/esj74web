@@ -196,7 +196,7 @@ For information on registration and presentation submissions, please see [**Regi
 <td>○</td>
 </tr>
 <tr class="odd">
-<td colspan=2><a href = "/moai">Mentoring & meetup (Moai)</a></td>
+<td colspan=2><a href = "/moai_en">Mentoring & meetup (Moai)</a></td>
 <td></td>
 <td></td>
 <td></td>
